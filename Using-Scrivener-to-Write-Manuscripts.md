@@ -30,3 +30,8 @@
 
 ![Screen Shot 2024-06-16 at 7 32 37 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/c9e7add2-8628-48c9-974f-abaf5863130a)
 
+
+## Part 6: Saving the writing as a word document
+
+
+- Lastly, you cannot send a finished product as a Scrivener file. To share your writing with others, which is to be expected, you can save the writing into a Word document and send that over to you colleagues. These Word documents will also function as revision numbers to your writing. Keep these Word documents saved on your local computer. 
