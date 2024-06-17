@@ -14,6 +14,8 @@
 
 - Once you start writing in one of the pages, it can be very helpful to use the inspector mode. This functions as an additional page that is tailor made for each page. There are two sections to it, the Synopsis portion on the top of the page and the Notes portion underneath it. Use the Synopsis part to write a main description of the paragraphs for that page. Additionally, use the Notes section to 1) write notes to your self on stuff you need to work one (consider it maybe like a to-do list) and 2) to add any references that support your writing. It is crucial to keep good documentation of all of your references!
 
+- You can also add references to papers that functioned as a template for that page!
+
 ![Screen Shot 2024-06-16 at 6 32 51 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/158de6e4-27c8-44ce-9331-56df77442485)
 
 
