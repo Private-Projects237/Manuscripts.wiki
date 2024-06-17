@@ -4,7 +4,7 @@
 
 ## Part 2: Main Writing Template
 
-- You can create pages and/or folders using the '+' sign on the top left portion of the file. Keep all of your writing under the 'Draft' folder. It is best to create a folder that is related to a main portion of the paper (Ex: Introduction, Methods, Analysis, etc), then create several pages that describes one or more paragraphs related to the main portion. This compartmentalization of writing will make it easier to stay organize and engage in work that over time will produce a good deliverable. 
+- You can create pages and/or folders using the '+' sign on the top left portion of the file. Keep all of your writing under the 'Draft' folder. It is best to create folders that are related to main portions of the paper (Ex: Introduction, Methods, Analysis, etc), then create several pages containing one or more paragraphs related to the main portion. This compartmentalization of writing will make it easier to stay organize and engage in work that over time will produce good quality deliverables. 
 
 
 ![Screen Shot 2024-06-16 at 6 27 24 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/f57e0970-33b2-4d73-bd76-77719e3a89ec)
