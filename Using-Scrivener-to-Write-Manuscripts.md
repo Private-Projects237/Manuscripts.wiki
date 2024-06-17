@@ -12,21 +12,21 @@
 
 ## Part 3: Utilizing Inspector (Blue i)
 
-Once you start writing in one of the pages, it can be very helpful to use the inspector mode. This functions as an additional page that is tailor made for each page. There are two sections to it, the Synopsis portion on the top of the page and the Notes portion underneath it. Use the Synopsis part to write a main description of the paragraphs for that page. Additionally, use the Notes section to 1) write notes to your self on stuff you need to work one (consider it maybe like a to-do list) and 2) to add any references that support your writing. It is crucial to keep good documentation of all of your references!
+- Once you start writing in one of the pages, it can be very helpful to use the inspector mode. This functions as an additional page that is tailor made for each page. There are two sections to it, the Synopsis portion on the top of the page and the Notes portion underneath it. Use the Synopsis part to write a main description of the paragraphs for that page. Additionally, use the Notes section to 1) write notes to your self on stuff you need to work one (consider it maybe like a to-do list) and 2) to add any references that support your writing. It is crucial to keep good documentation of all of your references!
 
 ![Screen Shot 2024-06-16 at 6 32 51 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/158de6e4-27c8-44ce-9331-56df77442485)
 
 
 ## Part 4: Making a Cohesive Narrative
 
-After you write your paragraphs for each page separately, you would want to inspect how all of this information fits into the bigger picture. There are two ways of going about this. First you will need to click on the folder where all of the pages are under. Next you can play around with the different page layouts. You can start by either reading all of the pages back to back by using 'scrivenings'. If there is too much to read you can focus on the synopses only by instead clicking on the 'corkboard' option. Lastly, click on the 'outliner' option to indicate the status of each page. Change the status to 'done' when no more edits are required. Again, this will only function for all pages under a specific folder. 
+- After you write your paragraphs for each page separately, you would want to inspect how all of this information fits into the bigger picture. There are two ways of going about this. First you will need to click on the folder where all of the pages are under. Next you can play around with the different page layouts. You can start by either reading all of the pages back to back by using 'scrivenings'. If there is too much to read you can focus on the synopses only by instead clicking on the 'corkboard' option. Lastly, click on the 'outliner' option to indicate the status of each page. Change the status to 'done' when no more edits are required. Again, this will only function for all pages under a specific folder. 
 
 
 ![Screen Shot 2024-06-16 at 6 39 41 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/8b9397f5-84ad-48fb-ab68-d8fa20034fcc)
 
 ## Part 5: Keeping Track of How Much You Have Written
 
-If you click on *Project* on the very top and scroll down to 'Writing History...', a GUI will appear that you inform you how much you have written every month. This can be a great way for you to keep track of how much work you have been producing in terms of writing.
+- If you click on *Project* on the very top and scroll down to 'Writing History...', a GUI will appear that you inform you how much you have written every month. This can be a great way for you to keep track of how much work you have been producing in terms of writing.
 
 ![Screen Shot 2024-06-16 at 7 32 37 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/c9e7add2-8628-48c9-974f-abaf5863130a)
 
