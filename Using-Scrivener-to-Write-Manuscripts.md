@@ -1,7 +1,3 @@
-asdfas
-
-
-
 ## Part 1: Creating a Scrivener file
 
 - Scrivener functions as its own file type. Before you can get started, set a location locally on your computer to save this file. Afterwards, you will be able to use the GUI system to start writing.
