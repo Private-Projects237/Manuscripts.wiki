@@ -16,6 +16,8 @@
 
 - You can also add references to papers that functioned as a template for that page!
 
+- Just make sure to compare your final product to your template references and other references to check for similarities. You do not want your headers (for example) to be identical to your template reference. 
+
 ![Screen Shot 2024-06-16 at 6 32 51 PM](https://github.com/Private-Projects237/Manuscripts/assets/81386436/158de6e4-27c8-44ce-9331-56df77442485)
 
 
