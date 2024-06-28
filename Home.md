@@ -22,13 +22,8 @@ We need to also standardized the organization of papers read for the manuscripts
 To organize this information, we should use DropBox. This can be accessed by login into your Microsoft 365 using you cougarnet email. Once there, click on OneDrive and there is a folder called `Literature Search Excel` that will contain that information. [OneDrive](https://uofh-my.sharepoint.com/personal/lledesma_cougarnet_uh_edu/_layouts/15/onedrive.aspx?view=0).
 
 
-## Highlighting take aways from the articles
-
-The main place that will summarize articles and build on ideas from what was read will be kept in wiki pages. This is because it is easier to access and there is more freedom to write or to link to other sources that excel does not provide. 
-
-- Writings about the Master's Proposal are here: [Master's Proposal](https://github.com/Private-Projects237/Manuscripts/wiki/Master's-Proposal)
-- Writings about the Pilot GnG EEG analysis are here: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis)
 ## Manuscripts underwork
+The main place that will summarize articles and build on ideas from what was read will be kept in wiki pages. This is because it is easier to access and there is more freedom to write or to link to other sources that excel does not provide. 
 
 - This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis)
 
