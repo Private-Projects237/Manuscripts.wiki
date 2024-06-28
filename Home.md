@@ -26,8 +26,8 @@ To organize this information, we should use DropBox. This can be accessed by log
 
 The main place that will summarize articles and build on ideas from what was read will be kept in wiki pages. This is because it is easier to access and there is more freedom to write or to link to other sources that excel does not provide. 
 
-- 
-
+- Writings about the Master's Proposal are here: [Master's Proposal](https://github.com/Private-Projects237/Manuscripts/wiki/Master's-Proposal)
+- Writings about the Pilot GnG EEG analysis are here: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis)
 ## Manuscripts underwork
 
 - This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis)
