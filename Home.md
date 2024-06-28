@@ -12,3 +12,10 @@ This is the main hub for the documentation of the manuscripts that are currently
 The main takeaway from this page is to standardized the process of writing manuscripts using Scrivener. This is a paid for application that can aid in the writing process by organizing writing in to separate chunks. This compartmentalization provides many benefits over traditional writing in Word. Read below the template created to use Scrivener for all writing related projects.
 
 - How to correctly writing using Scrivener: [Using Scrivener to Write Manuscripts](https://github.com/Private-Projects237/Manuscripts/wiki/Using-Scrivener-to-Write-Manuscripts)
+
+
+## Manuscripts underwork
+
+- This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis%5D)
+
+
