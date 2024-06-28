@@ -14,6 +14,14 @@ The main takeaway from this page is to standardized the process of writing manus
 - How to correctly writing using Scrivener: [Using Scrivener to Write Manuscripts](https://github.com/Private-Projects237/Manuscripts/wiki/Using-Scrivener-to-Write-Manuscripts)
 
 
+
+## Keeping track of papers that were read
+
+We need to also standardized the organization of papers read for the manuscripts. We need to identify which papers have already been read and give a summary of what the papers contain. Additionally it is important to identify what specific information from each paper will be useful to mention in a section of the manuscript. 
+
+To organize this information, we should use DropBox. This can be accessed by login into your Microsoft 365 using you cougarnet email. Once there, click on OneDrive and there is a folder called `Literature Search Excel` that will contain that information. 
+
+
 ## Manuscripts underwork
 
 - This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis)
