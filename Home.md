@@ -19,7 +19,7 @@ The main takeaway from this page is to standardized the process of writing manus
 
 We need to also standardized the organization of papers read for the manuscripts. We need to identify which papers have already been read and give a summary of what the papers contain. Additionally it is important to identify what specific information from each paper will be useful to mention in a section of the manuscript. 
 
-To organize this information, we should use DropBox. This can be accessed by login into your Microsoft 365 using you cougarnet email. Once there, click on OneDrive and there is a folder called `Literature Search Excel` that will contain that information. 
+To organize this information, we should use DropBox. This can be accessed by login into your Microsoft 365 using you cougarnet email. Once there, click on OneDrive and there is a folder called `Literature Search Excel` that will contain that information. [OneDrive](https://uofh-my.sharepoint.com/personal/lledesma_cougarnet_uh_edu/_layouts/15/onedrive.aspx?view=0).
 
 
 ## Manuscripts underwork
