@@ -16,6 +16,6 @@ The main takeaway from this page is to standardized the process of writing manus
 
 ## Manuscripts underwork
 
-- This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis%5D)
+- This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Behavioral and EEG analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Behavioral-and-EEG-analysis)
 
 
