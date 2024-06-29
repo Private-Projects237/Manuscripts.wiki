@@ -2,7 +2,8 @@
 
 - The cleaning process included a 4th order Butterworth bandpass filter (0.5-30Hz). They did not do segmentation rejection but instead bad segment identification and interpolation. Bad segments are segments that include significant muscle movements, eye movements and eye blinks (Magnuson et al., 2022). 
 
-- There were 5 GNG conditions, for a total of 200 trials. Each condition had 40 trials, 20 were Go trials and 20 were No-Go trials. EEG segments (did not use the word segment they used the words 'individual ERPs') that contained more than 100 microVolts or less than -100 microVolts were rejected (Howells et al., 2012). Doing the math that means that participants with at least 16 Go and No-Go trials were kept for analysis. 
+- A study on 53 subjects (~ 27 years old) in South Africa. There were 5 GNG conditions, for a total of 200 trials. Each condition had 40 trials, 20 were Go trials and 20 were No-Go trials. EEG segments (did not use the word segment they used the words 'individual ERPs') that contained more than 100 microVolts or less than -100 microVolts were rejected (Howells et al., 2012). Did not specify a number of segments were needed to create ERPs.
+
 
 - A paper by Kirmizi-Alsan and colleagues (2006) lookinh at GnG ERPs do not have a methods section.. lol. It has been cited 305 times.
 
@@ -18,7 +19,7 @@
 
 - This study used a lexical decision GnG task. There were two experimental blocks and the whole experiment contains 320 experimental trials (160 word and 160 nonword). So I am assuming a 50/50 GnG. Segments with more than 100 microVolts or less than -100 microVolts were removed. The average rejection rate was 9.2%. However, at least 30 trials were included for each condition before the averaged the data to make ERPs (Vergara-Martíne et al., 2020). 
 
-- This is a dissertation chapter looking at GnG during sleep deprivation. They had 12 female participants (~ mean age 22.8). The GnG had 300 trials with 20% of them being No-Go. This was a No-Go using angry faces. Segments 
+- This is a dissertation chapter looking at GnG during sleep deprivation. They had 12 female participants (~ mean age 22.8). The GnG had 300 trials with 20% of them being No-Go. This was a No-Go using angry faces. Segments with a z-value greater than 4 were discarded and replaced by cubic interpolation between segments. Notice this is the same guy that did the exact same thing in that other GnG paper (Magnuson, 2023). 
 
 ## How do people pick the GnG EEG recordings that make it into the analysis (Virtual Reality)
 
