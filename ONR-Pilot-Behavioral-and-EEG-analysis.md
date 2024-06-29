@@ -1,7 +1,3 @@
-dsdfgwert
-
-
-
 ## How do people pick the GnG EEG recordings that make it into the analysis
 
 - The cleaning process included a 4th order Butterworth bandpass filter (0.5-30Hz). They did not do segmentation rejection but instead bad segment identification and interpolation. Bad segments are segments that include significant muscle movements, eye movements and eye blinks (Magnuson et al., 2022). 
@@ -21,6 +17,13 @@ dsdfgwert
 - This study used a GnG paradigm on 65 students (~22.8 years). It was an 'emotional' GnG comprised of 6 blocks of 40 trials (total = 240). GO trials occurred 70% (n=28; 28 * 6 = 168) of the time. It seems their threshold for removing subjects from analysis is if they were missing more than 10% of trials. However, they failed to specify what microVoltage was used to flag for noisy segments (Czekóová et al., 2022). 
 
 - This study used a lexical decision GnG task. There were two experimental blocks and the whole experiment contains 320 experimental trials (160 word and 160 nonword). So I am assuming a 50/50 GnG. Segments with more than 100 microVolts or less than -100 microVolts were removed. The average rejection rate was 9.2%. However, at least 30 trials were included for each condition before the averaged the data to make ERPs (Vergara-Martíne et al., 2020). 
+
+- This is a dissertation chapter looking at GnG during sleep deprivation. They had 12 female participants (~ mean age 22.8). The GnG had 300 trials with 20% of them being No-Go. This was a No-Go using angry faces. Segments 
+
+## How do people pick the GnG EEG recordings that make it into the analysis (Virtual Reality)
+
+- This study used a VR GnG paradigm on 10 adults (mean age 24.3)!!!! Their task contained 400 trials and the Go to No-Go ratio is 3:7. They mention removing noisy epochs but do not say how many were removed nor what the microVolt threshold was to determine this (Yang et al., 2023).  
+
 
 
 ## References
@@ -45,3 +48,9 @@ Czekóová, K., Shaw, D. J., Lamoš, M., Špiláková, B. H., Salazar, M., Roman
 
 
 Vergara-Martínez, M., Gomez, P., & Perea, M. (2020). Should I stay or should I go? An ERP analysis of two-choice versus go/no-go response procedures in lexical decision. Journal of Experimental Psychology: Learning, Memory, and Cognition, 46(11), 2034.
+
+
+Yang, S., Enkhzaya, G., Zhu, B. H., Chen, J., Wang, Z. J., Kim, E. S., & Kim, N. Y. (2023). High-definition transcranial direct current stimulation in the right ventrolateral prefrontal cortex lengthens sustained attention in virtual reality. Bioengineering, 10(6), 721.
+
+
+Magnuson, J. (2023). Neural and motor responses to mental and physical fatigue (Doctoral dissertation, University of British Columbia).
