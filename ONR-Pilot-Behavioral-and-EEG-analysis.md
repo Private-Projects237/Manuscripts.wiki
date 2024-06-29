@@ -1,6 +1,6 @@
 ## How do people pick the GnG EEG recordings that make it into the analysis
 
-- The cleaning process included a 4th order Butterworth bandpass filter (0.5-30Hz). They did not do segmentation rejection but instead bad segment identification and interpolation. Bad segments are segments that include significant muscle movements, eye movements and eye blinks (Magnuson et al., 2022). 
+- The cleaning process included a 4th order Butterworth bandpass filter (0.5-30Hz). They did not do segmentation rejection but instead bad segment identification and interpolation. Bad segments are segments that include significant muscle movements, eye movements and eye blinks (Magnuson et al., 2022). They excluded participants if they had more than 25% or their EEG data removed from contaminates. 
 
 - A study on 53 subjects (~ 27 years old) in South Africa. There were 5 GNG conditions, for a total of 200 trials. Each condition had 40 trials, 20 were Go trials and 20 were No-Go trials. EEG segments (did not use the word segment they used the words 'individual ERPs') that contained more than 100 microVolts or less than -100 microVolts were rejected (Howells et al., 2012). Did not specify a number of segments were needed to create ERPs.
 
@@ -27,12 +27,20 @@
 
 
 
+## What types of neurophysiological analysis are done with the GnG data? ERPs?
+
+- Looked for N2 and P3 components in the Cz electrode. The latency windows to calculate for mean amplitudes for N2 were 200-300 ms and the P3 was 300-600 ms (according to ChatGPT, this means taking all values in this range and averaging them into one value). Describe the number of correct go trials +/- some trials same with the No-Go. They do this for two testing days (baseline vs sleep deprivation). They did a paired t-test to assess the effects of sleep in the amplitude difference between go and no-go trials. They used a two-way repeated measures ANOVA, with condition (control vs sleep deprivation) and task (emotional vs shape) as within subject factors, to assess GnG reaction time, accuracy, and ERP difference (Difference between go and no-go trials). For behavioral analysis, they did three separate two-way repeated measures ANOVA; one for Go trials; one for No-Go trials; and one for the averaged score of all trials. I think these behavioral two-way repeated measures ANOVA used the same factors for the GnG ERP difference (Magnuson et al., 2022). 
+
+- Used repeated measures ANOVA on amplitudes and latencies for N2, P2, and P300...
+
+- They used a time window of 310 to 610 ms to calculate the P3. They checked their outcome variable and it was normally distributed so they did not use any transformations. Used a repeated measures ANCOVA controlling for age and task version, with trial type (Go, No-goO as within subject factor. 
+
+
 ## References
 
 Magnuson, J. R., Kang, H. J., Dalton, B. H., & McNeil, C. J. (2022). Neural effects of sleep deprivation on inhibitory control and emotion processing. Behavioural brain research, 426, 113845.
 
 Howells, F. M., Stein, D. J., & Russell, V. A. (2012). Childhood trauma is associated with altered cortical arousal: insights from an EEG study. Frontiers in integrative neuroscience, 6, 120.
-
 
 Kirmizi-Alsan, E., Bayraktaroglu, Z., Gurvit, H., Keskin, Y. H., Emre, M., & Demiralp, T. (2006). Comparative analysis of event-related potentials during Go/NoGo and CPT: decomposition of electrophysiological markers of response inhibition and sustained attention. Brain research, 1104(1), 114-128.
 
