@@ -6,7 +6,7 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 
 ## EEG information
 
-- Segmentation rejection: 
+- [Segmentation rejection](https://github.com/Private-Projects237/Manuscripts/wiki/Segmentation-Rejection) 
 
 
 ## Analysis
