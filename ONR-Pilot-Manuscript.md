@@ -3,6 +3,10 @@ This manuscript and presentation will be analyzing behavioral and EEG data from 
 At the time of creating this page, we have 22 Pilot IDs, however not all of them will make it to the final analysis. The purpose of this page is to organize the different summary of information from the articles that have been read/skimmed which contain information about GnG and/or ERPs associated with the GnG. The papers chosen for this are available in [OneDrive](https://uofh-my.sharepoint.com/personal/lledesma_cougarnet_uh_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Flledesma%5Fcougarnet%5Fuh%5Fedu%2FDocuments%2FLiterature%20Search%20Excel&view=0). Additionally they have been saved locally in the manuscript directory under `articles`.
 
 
+## ROTC/Military
+- Explore research from this population that discusses `response inhibition` or maybe `sustained attention`. These seem to be the constructs that are mentioned frequently with the GnG. 
+
+
 ## GnG Background
 - [GnG Background Information (Baseline)](https://github.com/Private-Projects237/Manuscripts/wiki/GnG-Background-Information-(Baseline))
 
