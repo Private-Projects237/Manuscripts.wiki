@@ -12,7 +12,8 @@ The point of this wikipage is to summarize information about the GnG task and co
 
 - **Paper 4**: This paper starts by defining the importance to react quickly based on little information. This is then ____ to needing to inhibit ones behavior to achieve a specific goal- so I guess there is a planning process involved. Anyway this ability to stop an automated response is called *behavioral inhibition*, which is made up of three interrelated processes, one of them being *response inhibition*. The GnG is 'the most used cognitive paradigms to explore inhibitory processes'. The GnG has clinical implications and has been used in ADHD for its ability to provide information about 'motor preparedness' and 'response inhibition'. The paper mentions this task was used in `psychophysics` where the behavioral data (performance and reaction time) were analyzed. Then they started using EEG with it and allowed for the investigation of `inhibition, attention and cognitive processing` through the N2 and P3. This paper is interesting because it compares ERP differences from two GnG tasks with the difference being the ISI, the fast GnG (ISI = 500-800 ms) and the slow GnG (ISI = 3000-3700 ms). The faster GnG was superior providing a stronger N2 and P3. (Zamorano et al., 2014).
 
-- **Paper 5**: This is a dissertation looking at physical activity effects on inhibition in children. 
+- **Paper 5**: This is a dissertation looking at physical activity effects on inhibition in children. They mention that `response inhibition` is highly correlated with academic and social competence in children and has 'also been linked to social functioning later in life'. This paper then becomes interested in how physical activity influences inhibition **throughout** development. 
+
 
 
 ## Reference
