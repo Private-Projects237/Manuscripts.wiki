@@ -19,4 +19,5 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 ## Analysis
 
 - [GnG Behavioral analysis](https://github.com/Private-Projects237/Manuscripts/wiki/GnG-Behavioral-Analysis)
+- [GnG ERP Analysis](https://github.com/Private-Projects237/Manuscripts/wiki/GnG-ERP-Analysis)
 
