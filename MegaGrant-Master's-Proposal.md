@@ -2,6 +2,8 @@
 
 The function of this page is to structure the writing process for the Master's Proposal. The idea is to work backwords, we have data that we have preprocessed and analyzed. However, this analysis was somewhat grounded on what was present in the literature. The next step is to take a comprehensive look at articles available to see what has been done and what not has been done. In addition, we will be keep several pages below which will all summarize many articles, some pages however will be more specific in their summaries with the goal of answering certain questions. 
 
+**The writing process works best if you do NOT take breaks (days/weeks). However if that happens to be the case, start by rereading everything in these pages!**
+
 ## Literature Review
 - The goal is to summarize several studies that give information on the following ideas:
 1) Poor reading ability (Children or Adults)
