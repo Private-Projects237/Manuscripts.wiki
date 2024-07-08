@@ -12,6 +12,6 @@ The goal is to summarize several studies that give information on the following 
 4) poor reading ability and resting-state EEG (Children or Adults)
 We need to know this information because it will help us structure the main portion of our Introduction. Additionally, additional pages will be added below to re-read some of the articles or look for new articles to answer more specific questions. These additional pages will help finalize the Introduction and guide a clear and accurate research question/proposal. 
 
-- Summaries of articles that fit these descriptions: [MegaGrant Mater's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Mater's-Literature-Review)
+- Summaries of articles that fit these descriptions: [MegaGrant Master's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Literature-Review)
 
 
