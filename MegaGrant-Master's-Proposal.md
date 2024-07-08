@@ -5,10 +5,13 @@ The function of this page is to structure the writing process for the Master's P
 **The writing process works best if you do NOT take breaks (days/weeks). However if that happens to be the case, start by rereading everything in these pages!**
 
 ## Literature Review
-- The goal is to summarize several studies that give information on the following ideas:
+The goal is to summarize several studies that give information on the following ideas:
 1) Poor reading ability (Children or Adults)
 2) Poor reading ability and the brain (Children or Adults)
 3) Poor reading ability and neuroimaging (Children or Adults)
 4) poor reading ability and resting-state EEG (Children or Adults)
 We need to know this information because it will help us structure the main portion of our Introduction. Additionally, additional pages will be added below to re-read some of the articles or look for new articles to answer more specific questions. These additional pages will help finalize the Introduction and guide a clear and accurate research question/proposal. 
+
+- Summaries of articles that fit these descriptions: [MegaGrant Mater's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Mater's-Literature-Review)
+
 
