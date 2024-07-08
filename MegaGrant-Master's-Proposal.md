@@ -1,1 +1,12 @@
-asfddsaf
+# Overview
+
+The function of this page is to structure the writing process for the Master's Proposal. The idea is to work backwords, we have data that we have preprocessed and analyzed. However, this analysis was somewhat grounded on what was present in the literature. The next step is to take a comprehensive look at articles available to see what has been done and what not has been done. In addition, we will be keep several pages below which will all summarize many articles, some pages however will be more specific in their summaries with the goal of answering certain questions. 
+
+## Literature Review
+- The goal is to summarize several studies that give information on the following ideas:
+- 1) Poor reading ability (Children or Adults)
+- 2) Poor reading ability and the brain (Children or Adults)
+- 3) Poor reading ability and neuroimaging (Children or Adults)
+- 4) poor reading ability and resting-state EEG (Children or Adults)
+We need to know this information because it will help us structure the main portion of our Introduction. Additionally, additional pages will be added below to re-read some of the articles or look for new articles to answer more specific questions. These additional pages will help finalize the Introduction and guide a clear and accurate research question/proposal. 
+
