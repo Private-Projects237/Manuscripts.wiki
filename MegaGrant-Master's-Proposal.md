@@ -13,5 +13,14 @@ The goal is to summarize several studies that give information on the following 
 We need to know this information because it will help us structure the main portion of our Introduction. Additionally, additional pages will be added below to re-read some of the articles or look for new articles to answer more specific questions. These additional pages will help finalize the Introduction and guide a clear and accurate research question/proposal. 
 
 - Summaries of articles that fit these descriptions: [MegaGrant Master's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Literature-Review)
+- **Update** do to how long and inefficient this process is, we will only do this thorough writing for three papers. 
+
+## Findings related to EEG differences between poor spellers and good spellers
+
+
+
+
+## Outcomes of poor spelling children/adults
+
 
 
