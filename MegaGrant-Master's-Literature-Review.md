@@ -29,7 +29,10 @@ The **goal** of this paper is to look for resting-state EEG differences between 
 3) They found differences between groups in terms of power ratios between temporal and parieto-occipital regions. Looking at the graphs it seems that poor readers had higher ratios in several frequency bands compared to controls.
 
 
-**Discussion**: They chose poor spellers to study because they are 'remarkably handicapped in the ordinary school environment, despite even normal reading ability'... and 'spelling disabilities outlast(ing) the reading problems'. They repeat their findings from their results and then cite papers that reported something similar. 
+**Discussion**: They chose poor spellers to study because they are 'remarkably handicapped in the ordinary school environment, despite even normal reading ability'... and 'spelling disabilities outlast(ing) the reading problems'. They repeat their findings from their results and then cite papers that reported something similar. They did that weird threshold and % of subjects had excess power because of other studies that did something similar- so it was compared to that. They talk about how their parietal-occipital *derivations* match that of one study but not the others, however, the others had much smaller sample sizes. The biggest takeaway is a paper they mention by Gasser et al., (1988b), where it is believed that all frequency band power in neurotypical children aged 6-17 years will decrease with age except for alpha 2- this then shows was normal brain maturation looks like. Thus, the results of this paper show that the poor readers had lower alpha and beta compared to controls, which is evidence AGAINST maturational lag. Lastly the report on spatial differentiation, with poor readers having a value closer to 1 than controls, which means they have less differentiation across scalp regions. This finding is consistent with other studies where children *general brain dysfunction* have less spatial differentiation too. They end by saying there is a limitation in their findings because the groups did differ by *neurotic disposition*, which I think that means poor readers were more neurotic, thus this personality difference could also be influencing the EEG findings.
+
+
+**Paper 3**: 
 
 
 # References
