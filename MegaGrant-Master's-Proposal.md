@@ -1,6 +1,6 @@
 # Overview
 
-The function of this page is to structure the writing process for the Master's Proposal. The idea is to work backwords, we have data that we have preprocessed and analyzed. However, this analysis was somewhat grounded on what was present in the literature. The next step is to take a comprehensive look at articles available to see what has been done and what not has been done. In addition, we will be keep several pages below which will all summarize many articles, some pages however will be more specific in their summaries with the goal of answering certain questions. 
+The function of this page is to structure the writing process for the Master's Proposal. The idea is to work backwords, we have data that we have preprocessed and analyzed. However, this analysis was somewhat grounded on what was present in the literature. The next step is to take a comprehensive look at articles available to see what has been done and what has not been done. In addition, we will be keep several pages below which will all summarize many articles, some pages however will be more specific in their summaries with the goal of answering certain questions. 
 
 **The writing process works best if you do NOT take breaks (days/weeks). However if that happens to be the case, start by rereading everything in these pages!**
 
@@ -13,7 +13,7 @@ The goal is to summarize several studies that give information on the following 
 We need to know this information because it will help us structure the main portion of our Introduction. Additionally, additional pages will be added below to re-read some of the articles or look for new articles to answer more specific questions. These additional pages will help finalize the Introduction and guide a clear and accurate research question/proposal. 
 
 - Summaries of articles that fit these descriptions: [MegaGrant Master's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Literature-Review)
-- **Update** do to how long and inefficient this process is, we will only do this thorough writing for three papers. 
+- **Update** due to how long and inefficient this process is, we will only do this for three papers. 
 
 ## Findings related to EEG differences between poor spellers and good spellers
 
