@@ -35,9 +35,14 @@ The **goal** of this paper is to look for resting-state EEG differences between 
 **Paper 3**: 
 
 
+
+
 # References
 
 Pinkerton, F., D. R. Watson, and R. J. McClelland. "A neurophysiological study of children with reading, writing and spelling difficulties." Developmental Medicine & Child Neurology 31.5 (1989): 569-581.
 
 
 Byring, R. F., Salmi, T. K., Sainio, K. O., & Örn, H. P. (1991). EEG in children with spelling disabilities. Electroencephalography and clinical Neurophysiology, 79(4), 247-255.
+
+
+Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
