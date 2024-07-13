@@ -15,6 +15,11 @@ We need to know this information because it will help us structure the main port
 - Summaries of articles that fit these descriptions: [MegaGrant Master's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Literature-Review)
 - **Update** due to how long and inefficient this process is, we will only do this for three papers. 
 
+## Findings related to Maturational Lag
+
+- Contains information about articles discussing maturational lag: [MegaGrant Master's Maturational Lag](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Maturational-Lag)
+
+
 ## Findings related to EEG differences between poor spellers and good spellers
 
 - Contains information from articles and sources they cited about rsEEG power differences between poor spellers and controls : [MegaGrant Master's rsEEG power differences between poor and good spellers](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-rsEEG-power-differences-between-poor-and-good-spellers)
