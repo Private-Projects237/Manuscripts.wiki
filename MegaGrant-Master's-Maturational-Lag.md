@@ -37,8 +37,20 @@ Calculating relative power (Data Normalization): You can do it in MATLAB, it imp
 
 Used a mixed-model ANOVA on logarithm PSD of absolute powers, using group (children vs adults) as the main predictor, and frequency bands (delta, theta, alpha, beta) and regions (anterior, central, posterior) as the **within-subjects factors**  
 
-1) Figure 1 shows that children have higher absolute power compared to adults for all frequency bands (not topography)
-2) 
+1) Figure 1 shows that children have higher absolute power compared to adults for all frequency bands (not topography). In that same figure, comparing relative power of children and adults show that children tend to have lower alpha and beta relative power than adults and slightly higher delta and theta (tbh it looks almost the same). 
+2) Figure 2 shows absolute and relative power for the frequency bands between children and adults across three different regions (anterior, central, and posterior). When looking at relative power, it seems that this difference in power is much larger in the posterior region than anterior and central- most pronounced in alpha.
+
+**Conclusion/Discussion (Takeaways)**:
+- 'In the present report, an inverse delta-alpha relationship has been obtained in relative power'
+- 'As previously described, cerebral maturation entail a shift from low frequency bands (delta and theta), characteristic of children, to high frequency bands (alpha and beta), characteristic of young adults. In addition, the absolute power results showed more spectral power in all bands in the children than in the adults.'
+- 'Spontaneous EEG cerebral maturation progresses from posterior to anterior areas, at least for delta and theta bands'
+- 'Both age groups present similar brain topographies for delta and theta bands, but topographies for alpha and beta rhythms are even more similar between age groups.'
+- 'Finally, we suggest that the maturation of alpha and beta is related to the reduction of delta generators'
+
+## Paper 3
+
+
+
 
 
 ## References
