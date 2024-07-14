@@ -4,6 +4,10 @@
 
 The **goal** of this paper is to see how well the researchers can predict age from rs-EEG data (ages: 5, 7, 12, 14, 16, and 18). Another goal of this paper is to analyze longitudinal data. A third aim is genetics (will not be reported)
 
+
+**Paper 2**: 
+
+
 **Results**:
 
 1) Random forrest (regression) and relevance vector machine had a 94-95% accuracy in predicting age
