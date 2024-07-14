@@ -55,7 +55,12 @@ Used a mixed-model ANOVA on logarithm PSD of absolute powers, using group (child
 
 ## References
 
-Vandenbosch, M. M., van't Ent, D., Boomsma, D. I., Anokhin, A. P., & Smit, D. J. (2019). EEG‐based age‐prediction models as stable and heritable indicators of brain maturational level in children and adolescents. Human brain mapping, 40(6), 1919-1926.
+1) Vandenbosch, M. M., van't Ent, D., Boomsma, D. I., Anokhin, A. P., & Smit, D. J. (2019). EEG‐based age‐prediction models as stable and heritable indicators of brain maturational level in children and adolescents. Human brain mapping, 40(6), 1919-1926.
+
+
+2) Barriga-Paulino, C. I., Flores, A. B., & Gómez, C. M. (2011). Developmental changes in the eeg rhythms of children and young adults. Journal of Psychophysiology.
+
+3)
 
 
 ## References from the papers
