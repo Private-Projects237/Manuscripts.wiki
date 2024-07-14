@@ -21,10 +21,12 @@ The **goal** of this paper is to see how well the researchers can predict age fr
 - 'Some studies have shown a relation between brain maturational level and phenotype (ADHD, impulsivity, IQ)'
 
 
-
 ## Paper 2
 
+Starts by defining the frequency bands, states that there are 4 'fundamental' or 'classical' rhythms, which are delta, theta, alpha and beta. They also talk about gamma but briefly. They say there are two major stages of development, the first is from birth to the end of the first year and the second is from the first year up to adolescents. For the latter, there is a 'slight' decrease in synaptic densities (synaptic pruning) and continuous dendritic growth. They then switch to how these neural processes start and end in the brain- called maturation, which begins in the posterior and ends in the frontal region. They cite a paper that states grey matter decreases with age (Shaw et al., 2006) and white matter increases up until year 20 (Sowell et al., 2002). A paper was cited saying that 'decrease of lower EEG frequencies in adolescents might be caused by synaptic pruning, typical of this developmental period'(Whitford et al., 2007). This next part is **critical**, it is known that with *increasing age* that 'lower frequencies decrease and higher frequencies increase' (Somsen et al., 1997). To be more specific, with age there is a decrease in delta and theta power and an increase in alpha and beta, which characterized brain maturation (Matoušek and Peterson, 1973). Again this shift from a decrease in power from lower frequencies and an increase in power from higher frequencies (not gamma) signifies or represents brain maturation. 
 
+
+This next section will be explaining each frequency band in more detail and what their power represents in adolescents and in adults. Starting with 
 
 
 
@@ -44,3 +46,14 @@ Barriga-Paulino, C. I., Flores, A. B., & Gómez, C. M. (2011). Developmental cha
 Durston, S., & Casey, B. J. (2006). What have we learned about cognitive development from neuroimaging?. Neuropsychologia, 44(11), 2149-2157.
 
 Franke, K., Luders, E., May, A., Wilke, M., & Gaser, C. (2012). Brain maturation: predicting individual BrainAGE in children and adolescents using structural MRI. Neuroimage, 63(3), 1305-1312.
+
+Shaw, P., Greenstein, D., Lerch, J., Clasen, L., Lenroot, R., Gogtay, N. E. E. A., ... & Giedd, J. (2006). Intellectual ability and cortical development in children and adolescents. Nature, 440(7084), 676-679.
+
+Sowell, E. R., Trauner, D. A., Gamst, A., & Jernigan, T. L. (2002). Development of cortical and subcortical brain structures in childhood and adolescence: a structural MRI study. Developmental Medicine & Child Neurology, 44(1), 4-16.
+
+Whitford, T. J., Rennie, C. J., Grieve, S. M., Clark, C. R., Gordon, E., & Williams, L. M. (2007). Brain maturation in adolescence: concurrent changes in neuroanatomy and neurophysiology. Human brain mapping, 28(3), 228-237.
+
+Somsen, R. J., van't Klooster, B. J., van der Molen, M. W., van Leeuwen, H. M., & Licht, R. (1997). Growth spurts in brain maturation during middle childhood as indexed by EEG power spectra. Biological psychology, 44(3), 187-209.
+
+
+Matoušek, M., & Petersén, I. (1973). Frequency analysis of the EEG in normal children and adolescents. In Automation of clinical electroencephalography (pp. 75-102). Raven Press New York.
