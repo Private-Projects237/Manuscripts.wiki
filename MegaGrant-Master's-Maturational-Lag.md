@@ -14,6 +14,9 @@ The **goal** of this paper is to see how well the researchers can predict age fr
 - RVM was the best ML technique to predict age from rsEEG data
 - They argue that children's brain activity that deviates from their age group have 'patterns more like younger or older ages'. 
 - 'This study is the first to show that this prediction error was systematic and moderately to highly stable over a period of 1.5 years'
+- '... prediction error is **not** random noise, but moderately stable over a period of about 1.5 years, and to a large extent influenced by a genetic background of the subject.'
+- 'In parallel with the epigenetic clock ..., EEG-estimated brain maturation might become a tool that address questions concerning developmental trajectory.'
+- 'Some studies have shown a relation between brain maturational level and phenotype (ADHD, impulsivity, IQ)'
 
 
 
