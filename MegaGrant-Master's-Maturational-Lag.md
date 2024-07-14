@@ -26,7 +26,9 @@ The **goal** of this paper is to see how well the researchers can predict age fr
 Starts by defining the frequency bands, states that there are 4 'fundamental' or 'classical' rhythms, which are delta, theta, alpha and beta. They also talk about gamma but briefly. They say there are two major stages of development, the first is from birth to the end of the first year and the second is from the first year up to adolescents. For the latter, there is a 'slight' decrease in synaptic densities (synaptic pruning) and continuous dendritic growth. They then switch to how these neural processes start and end in the brain- called maturation, which begins in the posterior and ends in the frontal region. They cite a paper that states grey matter decreases with age (Shaw et al., 2006) and white matter increases up until year 20 (Sowell et al., 2002). A paper was cited saying that 'decrease of lower EEG frequencies in adolescents might be caused by synaptic pruning, typical of this developmental period'(Whitford et al., 2007). This next part is **critical**, it is known that with *increasing age* that 'lower frequencies decrease and higher frequencies increase' (Somsen et al., 1997). To be more specific, with age there is a decrease in delta and theta power and an increase in alpha and beta, which characterized brain maturation (Matoušek and Peterson, 1973). Again this shift from a decrease in power from lower frequencies and an increase in power from higher frequencies (not gamma) signifies or represents brain maturation. 
 
 
-This next section will be explaining each frequency band in more detail and what their power represents in adolescents and in adults. Starting with 
+This next section will be explaining each frequency band in more detail and what their power represents in adolescents and in adults. Starting with **delta**, this frequency band is not super important except that is highly present in the first two years of life and then tend not to be present in adults when awake or sleep (I think they mean visually in real time). Delta are see in adults when they are asleep [Click here to view sleep EEG](https://www.learningeeg.com/normal-asleep). Next is **theta**, this is more commonly seen in childhood and 'decreases progressively with age'. It represents (idk in children or adults but probably adults) drowsiness and sleepiness, and apparently it appears when doing a task that requires attention or working memory (Puligheddu et al., 2005 - I'm skeptical of this citation). Theta in children (7-10) is more present in the 'posterior areas'. It is then suggested by the same guy (Puligheddu) that this theta activity could be a precursor to the 'adult alpha rhythm and could be related to maturation'.
+
+
 
 
 
@@ -55,5 +57,6 @@ Whitford, T. J., Rennie, C. J., Grieve, S. M., Clark, C. R., Gordon, E., & Willi
 
 Somsen, R. J., van't Klooster, B. J., van der Molen, M. W., van Leeuwen, H. M., & Licht, R. (1997). Growth spurts in brain maturation during middle childhood as indexed by EEG power spectra. Biological psychology, 44(3), 187-209.
 
-
 Matoušek, M., & Petersén, I. (1973). Frequency analysis of the EEG in normal children and adolescents. In Automation of clinical electroencephalography (pp. 75-102). Raven Press New York.
+
+Puligheddu, M., de Munck, J. C., Stam, C. J., Verbunt, J., de Jongh, A., van Dijk, B. W., & Marrosu, F. (2005). Age distribution of MEG spontaneous theta activity in healthy subjects. Brain topography, 17, 165-175.
