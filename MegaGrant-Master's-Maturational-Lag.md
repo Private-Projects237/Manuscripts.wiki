@@ -49,6 +49,12 @@ Used a mixed-model ANOVA on logarithm PSD of absolute powers, using group (child
 
 ## Paper 3
 
+This paper starts off weird with 'Ontogenic(s)'. It then mentions that we can explore cortical maturation using resting state EEG recordings. Specifically they look at the amplitude of oscillations at different frequencies and their **peak frequencies**. They mention information the is also mentioned in other papers such as children aging result in diminishing absolute power for slow (lower) oscillations. And I think the next sentence is sayin that higher frequencies increase in power. Then they mention what I have also been noticing that some authors report a 'general decrease in absolute EEG power in all frequency bands' (Matoušek and Peterson, 1973; Wackermann and Matoušek 1998; Clark et al., 2001; Boord et al., 2007; Whitford et al., 2007) 'and others observed increases in the absolute or relative alpha-2 power' (Gasser et al., 1988). The authors dont use citations for this but state that as the 'brain matures', theta and alpha 1 (7.5-9.5 Hz) decreases but alpha 2 (9.5-12.5 Hz) increases. The latter, aka that alpha is most present in the parieto-occipital areas. So the conclusion from this and not surprisingly is 'Thus the investigation of brain maturation observe similar changes in slow frequencies and sometimes contradictory changes in high frequencies'. 
+
+The **goal** of this study is to 'reveal the trends of EEG spectral power and frequency maturation according to the EEG frequency pattern types in school age children.' Sample size was 15 children starting at age 8 doing 3 minutes eyes closed rsEEG and recordings were taken once a year every year until the age 16-17. They did a frequency analysis for Alpha, makes sense why they did eyes-closed. They also did a spectral power analysis, where they averaged absolute power in the following frequency bands: delta, theta, alpha-1, alpha-2, beta-1, and beta-2.
+
+
+
 
 
 
@@ -60,7 +66,8 @@ Used a mixed-model ANOVA on logarithm PSD of absolute powers, using group (child
 
 2) Barriga-Paulino, C. I., Flores, A. B., & Gómez, C. M. (2011). Developmental changes in the eeg rhythms of children and young adults. Journal of Psychophysiology.
 
-3)
+
+3) Soroko, S. I., Shemyakina, N. V., Nagornova, Z. V., & Bekshaev, S. S. (2014). Longitudinal study of EEG frequency maturation and power changes in children on the Russian North. International Journal of Developmental Neuroscience, 38, 127-137.
 
 
 ## References from the papers
@@ -96,3 +103,13 @@ Srinivasan, R. (1999). Spatial structure of the human alpha rhythm: global corre
 Gómez, C. M., Marco-Pallarés, J., & Grau, C. (2006). Location of brain rhythms and their modulation by preparatory attention estimated by current density. Brain research, 1107(1), 151-160.
 
 John, E. R., Thatcher, R. W., & Harmony, T. (2022). Functional Neuroscience: 3 Volume Set. Taylor & Francis.
+
+Matoušek, M., & Petersén, I. (1973). Frequency analysis of the EEG in normal children and adolescents. In Automation of clinical electroencephalography (pp. 75-102). Raven Press New York.
+
+Wackermann, J., & Matoušek, M. (1998). From theEEG age'to a rational scale of brain electric maturation. Electroencephalography and clinical Neurophysiology, 107(6), 415-421.
+
+Clarke, A. R., Barry, R. J., McCarthy, R., & Selikowitz, M. (2001). Age and sex effects in the EEG: development of the normal child. Clinical neurophysiology, 112(5), 806-814.
+
+Boord, P. R., Rennie, C. J., & Williams, L. M. (2007). Integrating" brain" and" body" measures: correlations between EEG and metabolic changes over the human lifespan. Journal of Integrative Neuroscience, 6(01), 205-218.
+
+Gasser, T., Verleger, R., Bächer, P., & Sroka, L. (1988). Development of the EEG of school-age children and adolescents. I. Analysis of band power. Electroencephalography and clinical neurophysiology, 69(2), 91-99.
