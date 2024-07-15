@@ -29,4 +29,4 @@ The main place that will summarize articles and build on ideas from what was rea
 
 - This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Manuscript](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Manuscript)
 
-
+- This page describes the work for the KBB new dry-EEG sample redesign: [KBB dry-EEG redesign](https://github.com/Private-Projects237/Manuscripts/wiki/KBB-dry%E2%80%90EEG-redesign)
