@@ -11,9 +11,12 @@ The second paragraph describes EEG and how it is used to diagnose epilepsy, clas
 
 The **goal** of this study was to perform EEG on africans with ACE to determine the prevalence and patterns of abnormal EEG (I think). They did this across 5 sites and then compared this across sites (South Africa, Tanzania, Uganda, Kenya, Ghana). The prevalence of epilepsy in these five sites (from a previous study) were 7-15 per 1000 and were associated with multiple parasites. A paper to classify seizures can be found in Thurman et al., 2011.
 
+
+Methods: A 3 minute **hyperventilation** EEG. They literally make them hyperventilate because that can trigger an *absence seizure*... 
+
 **Results**
 
-1) 
+1)  
 
 
 ## Paper 2
