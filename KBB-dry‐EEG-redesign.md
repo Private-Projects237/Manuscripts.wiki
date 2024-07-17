@@ -16,7 +16,7 @@ Additionally, we want to exclude any children we suspect of having epilepsy (for
 - Learning and Language
 - Exclude young children (< 13)
 
-The goal is to create a scrip that will group children into one of the four groups to be used for analysis or one of the three groups that will lead to exclusion- this will help us calculate how many children will be screened to reach our goal sample size. 
+The goal is to create a script that will group children into one of the four groups to be used for analysis or one of the three groups that will lead to exclusion- this will help us calculate how many children will be screened to reach our goal sample size. 
 
 
 ### Part 1: General data loading
