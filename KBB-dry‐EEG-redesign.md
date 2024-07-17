@@ -110,7 +110,7 @@ Below is the frequency and percentage of each group from the 2433 screeners so f
 
 We have been collecting screener data since 08/21/2023. Thus, these numbers represent screenings from the past ~11 months. With this in mind, we can predict that every year we will have ~2,700 screeners. We will continue to screen for the next three years, therefore our total screening numbers will be roughly ~10,800.
 
-Using this number we can multiple the percentages from above to obtain the final number for each group by the end of the study.
+Using this number we can multiply it by the prevalence proportion for each group to calculate the expected final sample size.
 
 
 | Groups  | Proportion | Expected n |
