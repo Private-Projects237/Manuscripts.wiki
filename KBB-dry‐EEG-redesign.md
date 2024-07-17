@@ -221,7 +221,7 @@ Below is the frequency and percentage of each group from the ~670 screeners so f
 ![Screen Shot 2024-07-16 at 8 01 27 PM](https://github.com/user-attachments/assets/5afb82ba-b3de-4409-9c62-e70048ff7ecb)
 
 
-Data collection will continue for another ~3 years, therefore we can take these numbers and multiply them by 4 to obtain an estimate of the final sample size at this rate. 
+Data collection will continue for another ~3 years, therefore we can take these numbers and multiply them by 4 to obtain an estimate of the final sample size at this rate. At this rate we should have ~2,700 children recruited with data collected by the end of the study. This is 1,300 short of what the grant promised. 
 
 
 | Groups  | Recruited | Expected n |
