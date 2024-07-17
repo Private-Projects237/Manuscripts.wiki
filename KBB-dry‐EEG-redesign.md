@@ -116,11 +116,11 @@ Using this number we can multiply it by the prevalence proportion for each group
 | Groups  | Proportion | Expected n |
 | ------------- | ------------- | ---|
 | Too Young  | .649  | 7009 |
-| Control  | .251  | 2710.8 |
-| Epilepsy  | .046  | 496.8 |
-| Learning-no Language  | .031 | 334.8 |
+| Control  | .251  | 2711 |
+| Epilepsy  | .046  | 497 |
+| Learning-no Language  | .031 | 335 |
 | DD no Learning nor Language  | .012  | 127 |
-| Language- no Learning | .006  | 64.8 |
+| Language- no Learning | .006  | 65 |
 | Learning & Language | .005  | 54 |
 
 
