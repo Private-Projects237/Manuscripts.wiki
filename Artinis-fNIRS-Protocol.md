@@ -14,6 +14,17 @@ Go to File > New Project File
 Save current project and that will open up a new project.
 
 
+## Load in the measurement template
+
+Measurement > Import Measurement
+
+Click on 'Browse' and then choose the 'test project.oxyproj' file. Then open.
+
+Now click on Measurement and click on the 'ONR pilot measurement'
+
+
+
+ 
 
 
 
