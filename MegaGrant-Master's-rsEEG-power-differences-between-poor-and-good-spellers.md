@@ -3,13 +3,18 @@ Since many of the research papers that look at this research question get off to
 
 1. What are the EEG spectral power differences between children or adults with poor spelling abilities/dyslexic and neurotypical controls?
 
+# How does this work?
+
+Several papers have been chosen based on their accessibility in Google Scholar after choosing terms of best interest in answering the question from above. Information from these papers are available below. Additionally, these papers will also cite other papers that have done similar experiments. For these papers, we will look at them briefly (one by one) then determine if they the papers below did justice in paraphrasing their findings, if so they will be included into the paper as well- if not then we may either include them but present them more accurately or exclude them entirely.
+
+
 # Information from the papers
 
 ## Paper 1
 
 They mention that there are brain activity differences between normal readers and poor readers and then cite several studies (Sklar et al., 1972; Maxwell et al., 1974; Duffy et al., 1980; Grunau et al., 1981). They do not explain these studies nor their findings (aka direction of effect and for what frequency band). They then also mention that poor readers have smaller amplitudes and longer latencies than normal readers but do not say for what types of ERPs- they do cite several studies tho. The biggest take away from this is ‘However, a consistent pattern of abnormality has yet to emerge, which may be due to inconsistencies in the methods used and the varied selection criteria for poor readers. It is still unclear whether the alterations observed are a manifestation of some underlying neurophysiological defect, or are secondary to differences in the cognitive processing of sensory stimuli and part of a normal population variation.’ Another important thing mentioned here is ‘It has also been suggested that individual differences in basic cortical processing are manifested more clearly under resting or passive conditions’ (Callaway 1975).
 
-**Methods**: poor and good reading children (8-9 years)
+**Methods**: poor and good reading children (8-9 years; Eyes open and closed)
 
 **Results**: 
 - Poor reading group scored worse that controls on a reading and spelling test
@@ -28,9 +33,59 @@ They mention that there are brain activity differences between normal readers an
 
 
 
+## Paper 2
+
+A single study is cited that shows adolescents with dyslexia that are very poor spellers (need to meet both criteria) had excess of power for lower frequency bands (Byring & Michelsson, 1984). Then another study is cited questioning the effectiveness of analyzing EEG data between dyslexics and controls (Conners 1978). Several papers are then citing showing inconsistencies with spectral absolute power differences between children with **dyslexia** and controls in eyes-closed (Sklar et al., 1972; Colon et al., 1979; Duffy et al., 1986; Pinkerton et al., 1989; Fein et al., 1986; Garcia de Leon et al., 1989). You can find studies that reported, lower alpha, higher alpha, lower beta, higher beta, and higher theta as characterizing dyslexia (maybe it depends on type of dyslexia or age?- the paper actually cites these so please review the paper!). The next paragraph introduces topographical location. This is measured (I think) by obtaining power for two brain regions (posterior and anterior) and obtaining a ratio- the closer this ratio is to one the less ‘topographical differentiation’. Gasser and colleagues (1983) reported anterior/posterior ratios closer to 1 in children with ‘mild mental retardation and learning disabilities’.
+
+Methods: poor and good spelling children (12-14.8 years; eyes-closed)
+
+Results:
+
+- Neurotic disposition (I think neurotisism personality traits) were more common in poor spellers than controls.
+- EEG activity was categorized as normal or abnormal (excess in lower power, other). 22% of the index had excessive power for lower frequency while for controls it was 5.5%.
+- ‘the absolute power of alpha and beta bands of the parietal-occipital derivations (I think this means region(s)) were significantly lower in the index group than in controls’
+- The temporal to parietal-occipital band power ratios were ignificantly higher in the index group than in controls on the left (alpha, beta, and theta power) and on the right (alpha power), as were the left-sided fronto-central to parieto-occipital beta power ratios. 
+- The topographical distribution indices of absolute alpha power were significantly higher in temporal derivations  and significantly lower in the occipito-parieto derivations in the index group than in controls. 
+
+Discussion
+- ‘poor spellers are remarkably handicapped in the ordinary school environment, despite even normal reading ability (Frith, 1978).’
+- ‘The difference was most conspicuous in regard to general excess of slow activity (22% vs 5%), a finding comparable to the 24% excess of slow activity among dyslexic adolescents reported by Byring and Michelson (1984)’.
+- ‘the abnormally low amount of alpha activity in the parieto-occipital derivations of index children is analogous to the findings reported by Sklar et al., (1972) and Colon et al., (1979)’.
+- ‘Moreover, somewhat decreased absolute alpha 1, alpha 2, beta 1 and beeta 2 powers have been seen in the occipital derivations of learning disabled children (Gasser 1983).’
+- IMPORTANT: The study by Gasser et al. (1988b) implies that all band powers, except alpha 2, decreases within the age range of 6-17 years. Considering that in the present study the alpha and beta powers were actually lower in the index group than in controls, an interpretation of the qEEG findings in terms of a **general maturation lag** in the index group seems out of the question.
+- ‘Spatial differentiation was decreased, I.e., anterior/posterior qEEG ratios closer to one were seen in the index group compared with controls. The finding is analogous to those seen in children with symptoms of  a general brain dysfunction (Lairy and Netchin 1960; plus more). The best discriminators were the temporal to parieto-occipital ratios of the alpha power.’
+
+## Paper 3
+
+They mention that papers looking for differences in alpha rhythms between dyslexics and non dyslexics report conflicting findings. Duffy and colleagues (1980) showed that dyslexics had larger amplitudes for alpha than controls which ‘sugg(ests) an exaggerated cortical inhibition … during indling conditions ’. However Rumsey and colleagues (1989) and Garcia de Leon and friends (1989) found no alpha power differences between dyslexics and non dyslexics. ‘It can be speculated that these conflicting findings are due to some crucial methodological differences in the spatial and frequency analysis of cortical EEG rhythms’. 
+ 
+Methods: dyslexics vs non-dyslexics (~11 years; eyes-closed)
+
+Results:
+- Dyslexics took longer to read and were less accurate. This was for both real and pseudo words.
+- ‘The control group presented alpha 1 sources with the maximal values of amplitude distributed in parieto-occipital regions… Compared to the normal control children, dyslexics showed a decrease in amplitude of alpha 1 and alpha 2 sources and an increase in the delta band.’
+- ‘No statistically significant correlation was found between the reading accuracy of words or pseudo-words and the mentioned LORETA solutions’
+- ‘… showed a statistically significant interaction between the factors Group (Controls, Dyslexics) and Band (delta, theta, alpha 1, alpha 2, alpha 3, beta 1, beta 2, gamma). Post-hoc testing indicated that the “global” alpha 2 and alpha 3 sources were lower in power in the dyslexics than control subjects’ For the graphs, the LORETA current density is another unit for power!- specifically it is defined as ‘relative power current density at cortical voxels of lobar regions of interest’.
+- In Figure 2, it seems that Parietal and Occipital are the regions where we see the biggest difference in rsEEG power between groups. 
+
+Discussion:
+- ‘In this conflicting framework, the present results showed that parietal, occipital, and temporal cortical sources of resting state low- and high-frequency alpha rhythms were slightly but significantly lower in amplitude in the dyslexics than control children’.
+- ‘In dyslexics, some of these sources (aka sentence from above) were correlate to reading time of pseudo-words; the higher the alpha power, the shorter the reading time.’
+- ‘The present results complement previous evidence showing abnormal EEG rhythms in dyslexics engaged in reading tasks. ’
+- ‘According to previous theoretical speculations about the physiological meaning of low- (about 10-12 Hz) and high-frequency (about 8-10 Hz) alpha rhythms in humans (klimesch, 1999; Pfurtscheller and Lopes da Silva, 1999), the present results suggest that dyslexia might be due to abnormal oscillatory neural mechanisms regarding cortical networks involved in peculiar phonological, semantic, and lexical processes (i.e. high-frequency alpha rhythms) as well as in the modulation of cortical arousal and vigilance (i.e., low-frequency alpha rhythms)’
+
+
+## Paper 4
+
+
+
+
+
 ## References
 
 Pinkerton, F., Watson, D. R., & McClelland, R. J. (1989). A neurophysiological study of children with reading, writing and spelling difficulties. Developmental Medicine & Child Neurology, 31(5), 569-581.
+
+Byring, R. F., Salmi, T. K., Sainio, K. O., & Örn, H. P. (1991). EEG in children with spelling disabilities. Electroencephalography and clinical Neurophysiology, 79(4), 247-255.
 
 
 ## References from the papers
@@ -52,4 +107,28 @@ Murdoch, B. D. (1974). Changes in the electro-encephalogram in minimal cerebral 
 Rebert, C. S., Wexler, B. N., & Sproul, A. (1978). EEG asymmetry in educationally handicapped children. Electroencephalography and Clinical Neurophysiology, 45(4), 436-442.
 
 Ahn, H., Prichep, L., John, E. R., Baird, H., Trepetin, M., & Kaye, H. (1980). Developmental equations reflect brain dysfunctions. Science, 210(4475), 1259-1262.
+
+Byring, R., & Michelsson, K. (1984). School failure caused by dyslexia among adolescents visiting an adolescent unit. Acta Paedopsychiatrica: International Journal of Child & Adolescent Psychiatry.
+
+Hughes, J. R. (1978). Electroencephalographic and neurophysiological studies in dyslexia. Dyslexia: An appraisal of current knowledge, 205-239.
+
+Colon, E. J., Notermans, S. L. H., De Weerd, J. P. C., & Kap, J. (1979). The discriminating role of EEG power spectra in dyslexic children. Journal of Neurology, 221, 257-262.
+
+Fein, G., Galin, D., Yingling, C. D., Johnstone, J., Davenport, L., & Herron, J. (1986). EEG spectra in dyslexic and control boys during resting conditions. Electroencephalography and Clinical Neurophysiology, 63(2), 87-97.
+
+García de León, M., Portellano, J. A., Cabanyes, J., & González, L. (1989). Brain mapping studies in dyslexia. Archivos de Neurobiologia, 52(5), 228-233.
+
+Gasser, T., Möcks, J., Lenard, H. G., Bächer, P., & Verleger, R. (1983). The EEG of mildly retarded children: developmental, classificatory, and topographic aspects. Electroencephalography and clinical Neurophysiology, 55(2), 131-144.
+
+Gasser, T., Verleger, R., Bächer, P., & Sroka, L. (1988). Development of the EEG of school-age children and adolescents. I. Analysis of band power. Electroencephalography and clinical neurophysiology, 69(2), 91-99.
+
+Rumsey, J. M., Coppola, R., Denckla, M. B., Hamburger, S. D., & Kruesi, M. J. (1989). EEG spectra in severely dyslexic men: rest and word and design recognition. Electroencephalography and clinical neurophysiology, 73(1), 30-40.
+
+Klimesch, W. (1999). EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis. Brain research reviews, 29(2-3), 169-195.
+
+Pfurtscheller, G., & Da Silva, F. L. (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. Clinical neurophysiology, 110(11), 1842-1857.
+
+
+
+
 
