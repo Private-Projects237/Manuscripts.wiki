@@ -117,6 +117,7 @@ Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ...
 
 Papagiannopoulou, E. A., & Lagopoulos, J. (2016). Resting state EEG hemispheric power asymmetry in children with dyslexia. Frontiers in pediatrics, 4, 11.
 
+Schiavone, G., Linkenkaer-Hansen, K., Maurits, N. M., Plakas, A., Maassen, B. A., Mansvelder, H. D., ... & van Zuijen, T. L. (2014). Preliteracy signatures of poor-reading abilities in resting-state EEG. Frontiers in human neuroscience, 8, 735.
 
 ## References from the papers
 
