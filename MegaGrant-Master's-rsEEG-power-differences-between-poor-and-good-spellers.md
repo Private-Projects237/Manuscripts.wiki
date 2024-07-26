@@ -78,6 +78,32 @@ Discussion:
 ## Paper 4
 
 
+This paper is focused on lateralization in dyslexia. They mention papers that have used EEG to investigate lateralization in dyslexics and the main take away is ‘attenuation in the power of faster frequencies (such as alpha and gamma) and an increase in the power of slower frequencies (such as delta and theta)’- (used no citations for this). This is also the first paper so far to explicitly mention the concept of maturational lag. The argument for maturational lag in dyslexics is the ‘predominance of the slower frequencies’. They now start to cite findings from other papers such as attenuated beta power in the central and bilateral mid temporal regions (Fein et al., 1986). Switching to lateralization they cite the study from Duffy and colleagues (1980) where there is an increase in alpha in the left hemisphere temporal areas ‘as well as the left parietal and left posterior-central and frontal areas in dyslexia’ (This sort of contradicts maturational lag in my opinion but somehow the authors interpret this as a support for it…). Lastly, Sklar and colleagues (1972) had the results that I think as very consistent with maturational lag, that children with dyslexia had higher power in delta/theta (3-7 Hz) and that controls had higher alpha power (9-14 Hz).
+
+Methods: dyslexic vs controls (age: ~8 years)
+
+Results:
+- ‘Control subjects exhibited significantly decreased frontal Theta EEG power, when this was compared to central and parietal regions … Children with dyslexia did not exhibit any significant EEG power change across frontal, central, and parietal regions for any EEG frequency band’
+- ‘Children with dyslexia had significantly decreased EEG power in the left, compared to the right hemisphere for Alpha 2 and Beta frequency bands, whereas control subjects had significantly decreased EEG power in the left hemisphere for the Theta band’
+- ‘Children with dyslexia had significantly greater Theta power in the frontal region, also significantly greater Theta power in Broca’s Area and greater Theta power in the left hemisphere when compared to controls.’ Look at Figures 1 and 2- btw this is for relative power.  (The results section in the paper is half a page)
+
+Discussion
+- ‘Spectral analyses were examined across (i) frontal, central,. And posterior brain regions, (ii) Broca’s and Wernicke’s area, and finally, (iii) left and right hemispheres. 
+- ‘The results of these analyses revealed significantly increased theta power for the dyslexia group (when compared to controls) in frontal brain regions, the scalp topography corresponding to Broca’s area and greater theta power in the left hemisphere.’
+- ‘Children with dyslexia also had significantly decreased EEG power on the left alpha 2 and beta frequency bands, but had significantly increased EEG power in the left hemisphere for the theta band’.
+- They then start saying how their results aligned with some studies and not with others. Then they mention the following which I think is good to know: ‘However, direct comparison of these findings to our results is limited due to significant differences in the way the statistics were conducted’
+- ‘Evidence suggest that theta band power underlies the mechanism by which cognitive control is realized’ (Cavanagh & Frank, 2014)
+- ‘Collectively, our findings confirm that at a resting state, the EEG of children with dyslexia significantly differ from matched controls in theta frequency across distributed cortical locations (i.e., frontal and Broca’s area as well as the left hemisphere) which are integral to the process of language related information’
+- Maturational lag is not mentioned at all in the discussion! Which is odd considering it is present in the abstract and twice in the introduction. 
+
+## Paper 5
+
+This paper offers several citations to studies showing higher delta and theta power in children (and maybe adults) that have dyslexia compared to controls during a phonological task. They also mention that dyslexics have lower alpha and beta activity when they are reading. They then cite a shit load of studies comparing resting-state EEG between dyslexics and controls (11 citations, some of which look familiar = Sklar et al., 1972; Colon et al., 1979; Ahn et al., 1980; Duffy et al., 1980; Pinkerton et al., 1989; Rumsey et al., 1989; Harmony et al., 1995; Clarke et al., 2002; Babiloni et al., 2012). This part is IMPORTANT: ‘However, differences in participant cohorts—ranging from preschool or school-age children, to adolescents or adults and varying degrees of language disability—and EEG biomarker definitions has prevented a consensus about possible neuronal signatures of dyslexia.’ This has to be the laziest intro I have ever read, the citations that there were differences between groups is all that is mentioned. 
+
+Methods: two at risk groups and 1 control (~ 3 years Eyes Open)
+
+Results:
+- Children are too young to make use of this information.
 
 
 
@@ -86,6 +112,10 @@ Discussion:
 Pinkerton, F., Watson, D. R., & McClelland, R. J. (1989). A neurophysiological study of children with reading, writing and spelling difficulties. Developmental Medicine & Child Neurology, 31(5), 569-581.
 
 Byring, R. F., Salmi, T. K., Sainio, K. O., & Örn, H. P. (1991). EEG in children with spelling disabilities. Electroencephalography and clinical Neurophysiology, 79(4), 247-255.
+
+Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
+
+Papagiannopoulou, E. A., & Lagopoulos, J. (2016). Resting state EEG hemispheric power asymmetry in children with dyslexia. Frontiers in pediatrics, 4, 11.
 
 
 ## References from the papers
@@ -127,6 +157,14 @@ Rumsey, J. M., Coppola, R., Denckla, M. B., Hamburger, S. D., & Kruesi, M. J. (1
 Klimesch, W. (1999). EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis. Brain research reviews, 29(2-3), 169-195.
 
 Pfurtscheller, G., & Da Silva, F. L. (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. Clinical neurophysiology, 110(11), 1842-1857.
+
+Cavanagh, J. F., & Frank, M. J. (2014). Frontal theta as a mechanism for cognitive control. Trends in cognitive sciences, 18(8), 414-421.
+
+Harmony, T., Marosi, E., Becker, J., Rodríguez, M., Reyes, A., Fernández, T., ... & Bernal, J. (1995). Longitudinal quantitative EEG study of children with different performances on a reading-writing test. Electroencephalography and clinical neurophysiology, 95(6), 426-433.
+
+Clarke, A. R., Barry, R. J., McCarthy, R., & Selikowitz, M. (2002). EEG analysis of children with attention-deficit/hyperactivity disorder and comorbid reading disabilities. Journal of learning disabilities, 35(3), 276-285.
+
+Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
 
 
 
