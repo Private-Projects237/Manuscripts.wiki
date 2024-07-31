@@ -25,7 +25,7 @@ We need to know this information because it will help us structure the main port
 - Contains information from articles and sources they cited about rsEEG power differences between poor spellers and controls : [MegaGrant Master's rsEEG power differences between poor and good spellers](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-rsEEG-power-differences-between-poor-and-good-spellers)
 
 
-## Outcomes of poor spelling children/adults
+## General Knowledge and Outcomes of poor spelling children/adults
 
-
+- Contains information that will help formulate the first few paragraphs of the manuscript. Will describe information about maybe the prevalence of poor spelling, why it is important to know, what are the consequences of this, what research is known and set the stage for what is not know and needs further investigation : [MegaGrant Master's General Knowledge and Outcomes of Poor Spelling Children/Adults](https://github.com/Private-Projects237/Manuscripts/wiki/%5BMegaGrant-Master's-General-Knowledge-and-Outcomes-of-Poor-Spelling-Children-Adults) 
 
