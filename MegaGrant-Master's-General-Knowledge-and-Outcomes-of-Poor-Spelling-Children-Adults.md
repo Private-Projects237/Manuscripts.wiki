@@ -2,7 +2,7 @@ The literature information about poor spellers is very important to understand t
 
 1. What are poor spellers?
 2. What is the prevalence of poor spellers?
-3. What is typically known about poor spellers?
+3. What is typically known about poor spellers? (This can be general!)
 4. What is not known about poor spellers?
 5. Why is it important to know more about this line of research?
 6. How does this information differ between poor spelling children and poor spelling adults?
