@@ -15,6 +15,8 @@ We will be trying something new. Initially search terms are documented in an exc
 
 - Poor Spellers
 - Poor Spelling
+- Spelling Disability
+- Reading Disability
 - Outcomes
 - Adults
 - Adolescents
