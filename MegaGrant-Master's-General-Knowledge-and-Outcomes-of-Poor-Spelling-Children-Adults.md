@@ -26,10 +26,12 @@ Our main manuscript is focused on adults and adolescents- thus these papers will
 
 # Information from papers
 
+### Paper 1
 
+It is good to know how to spell because it is seen by others as a sign of intelligence and studiousness (Gerbell and Hall, 1987). A study showed that higher spelling errors are perceived as lower intelligence in college students (Kriener et al., 2002). This is also true in obtaining jobs, with two mispellings or more leading to higher chance of not being interview (Dortch, 1991). A survey in Hoffman and colleagues (1987) study showed that 65% of 'adults with low literacy skills' had 'significant problems' with spelling. Therefore, it seems that improvement in spelling is important for better job opportunity and 'self-actualization'.  
 
 # References
 
-
+Sawyer, D. J., & Joyce, M. T. (2006). Research in spelling: Implications for adult basic education. Review of adult learning and literacy, 6, 71-152.
 
 # References from papers
