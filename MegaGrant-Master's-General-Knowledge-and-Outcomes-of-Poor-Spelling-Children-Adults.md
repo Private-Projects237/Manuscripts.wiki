@@ -30,6 +30,10 @@ Our main manuscript is focused on adults and adolescents- thus these papers will
 
 It is good to know how to spell because it is seen by others as a sign of intelligence and studiousness (Gerbell and Hall, 1987). A study showed that higher spelling errors are perceived as lower intelligence in college students (Kriener et al., 2002). This is also true in obtaining jobs, with two mispellings or more leading to higher chance of not being interview (Dortch, 1991). A survey in Hoffman and colleagues (1987) study showed that 65% of 'adults with low literacy skills' had 'significant problems' with spelling. Therefore, it seems that improvement in spelling is important for better job opportunity and 'self-actualization'.  
 
+In the past rote memorization was encouraged to get good at spelling- now thanks to Chomsky (1968) we know that spelling ability comes from being in a 'rich language environment' where kids can figure out the rules of language and use them in novel situations. 'For example, a child who used *goed* for *went* or *runned* for *ran* was applying the regular rule for forming past-tense verbs, but had not yet recognized or internalized irregular forms'. (This makes sense, when you think of the verb 'jump', its past-tense is 'jumped', so you would figure out the rule for past-tense verbs is adding an 'ed' to the present tense verb. However, this does not apply to all verbs, and that comes with practice to memorize when to use which rule). 
+
+
+
 # References
 
 Sawyer, D. J., & Joyce, M. T. (2006). Research in spelling: Implications for adult basic education. Review of adult learning and literacy, 6, 71-152.
