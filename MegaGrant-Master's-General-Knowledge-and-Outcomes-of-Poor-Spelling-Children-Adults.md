@@ -72,7 +72,7 @@ Other takeaways, attrition in poor readers for this study was higher than contro
 
 ### Paper 3
 
-In older adults (60-70), spelling recognition tasks have been used to determine that 'recognizing a word as correctly spelled is less susceptible to age declines than producing correct spelling (MacKay et al., 1999; Abrams & Stanley)'. The critique for this type of paradigm is the timing aspect- with the words being presented for 50-390 ms, it does not represent real life reading.
+In older adults (60-70), spelling recognition tasks have been used to determine that 'recognizing a word as correctly spelled is less susceptible to age declines than producing correct spelling (MacKay et al., 1999; Abrams & Stanley, 2004)'. The critique for this type of paradigm is the timing aspect- with the words being presented for 50-390 ms, it does not represent real life reading.
 
 In contrast to recognition is spelling, where words are spelled after words are presented verbally. This can be known as spelling retrieval and it is influenced by different factors. We know there are individual differences (variability) in spelling performance, which can be used to create good and bad speller groups. It is thought that poor spellers have difficulties with
 1. 'orthographic representations of words' (Holmes & Malone, 2004)
@@ -81,9 +81,17 @@ In contrast to recognition is spelling, where words are spelled after words are 
 
 It is then thought these difficulties in poor spellers get compounded by age- so that older spellers will have more spelling difficulties than younger adults, but so far findings are conflicting. They then cite a study by Burt and Butterworth (1996) that 'children who are good spellers may be able to maintain in adulthood their level of spelling knowledge and ability to use phonological information for spelling'.
 
-There are two theories that are use to 'understand the process underlying spelling production'. The first is presented as the traditional one, known as **dual route theories** (Barry, 1994; Barry & Seymore, 1988; Coltheart, 1978; Coltheart et al., 1993). This framework proposes that there is a lexical and nonlexical process, on which either can be used to produce spelling. The lexical process is the ability to retrieve the correct spelling of a word from memory (Ex: Wednesday). The nonlexical process involves using the parts of speech that make up the word to spell it- being able to break down a word into its phonemes to spell it. Obviously both are important but nonlexical is limited to words whose spelling follows how they are pronounces. In cases of 'irregularly-spelled words' such as *yacht*, spelling it using this process will lead to 'phonologically plausible mispellings' (Barry, 1994)'. Thus, the lexical process is 'used for words that are not spelled the way they sound'.
+There are two theories that are use to 'understand the process underlying spelling production'. The first is presented as the traditional one, known as **dual route theories** (Barry, 1994 (can't find this paper); Barry & Seymore, 1988; Coltheart, 1978 (can't find this pape); Coltheart et al., 1993). This framework proposes that there is a lexical and nonlexical process, on which either can be used to produce spelling. The lexical process is the ability to retrieve the correct spelling of a word from memory (Ex: Wednesday). The nonlexical process involves using the parts of speech that make up the word to spell it- being able to break down a word into its phonemes to spell it. Obviously both are important but nonlexical is limited to words whose spelling follows how they are pronounces. In cases of 'irregularly-spelled words' such as *yacht*, spelling it using this process will lead to 'phonologically plausible mispellings' (Barry, 1994- can't find this paper)'. Thus, the lexical process is 'used for words that are not spelled the way they sound'.
 
 Some jargon to know, the sounds of words means **phonology**, they way they are spelled is **orthography**, and what the words mean is **semantics**. 
+
+**Discussion**
+
+- 'Compared to young adults, older adults' spelling retrieval was most impaired when they were poor spellers, resulting in age differences among poor spellers'.
+- '... these results suggest that being a poor speller is especially problematic in old age, where aging compounds the existing problems cause by poor spelling.'
+- 'good spellers had more accurate recognition of both correctly spelled words and misspelled words than poor spellers, but the two were equivalent in recognizing pseudowords. These findings support the idea that declines in spelling that result from aging are fundamentally different than those caused by individual spelling ability'.
+
+
 
 
 # References
@@ -92,7 +100,7 @@ Sawyer, D. J., & Joyce, M. T. (2006). Research in spelling: Implications for adu
 
 Maughan, B., Messer, J., Collishaw, S., Pickles, A., Snowling, M., Yule, W., & Rutter, M. (2009). Persistence of literacy problems: spelling in adolescence and at mid‐life. Journal of Child Psychology and Psychiatry, 50(8), 893-901.
 
-
+Margolin, S. J., & Abrams, L. (2007). Individual differences in young and older adults' spelling: Do good spellers age better than poor spellers?. Aging, Neuropsychology, and Cognition, 14(5), 529-544.
 
 
 # References from papers
@@ -143,4 +151,18 @@ Bruck, M. (1992). Persistence of dyslexics' phonological awareness deficits. Dev
 
 Maughan, B. (1995). Long-term outcomes of developmental reading problems. Child Psychology & Psychiatry & Allied Disciplines.
 
+MacKay, D. G., & Burke, D. M. (1990). Chapter five cognition and aging: a theory of new learning and the use of old connections. In Advances in psychology (Vol. 71, pp. 213-263). North-Holland.
 
+Abrams, L., & Stanley, J. H. (2004). The detection and retrieval of spelling in older adults. Advances in psychology research, 33, 87-109.
+
+Holmes, V. M., & Malone, N. (2004). Adult spelling strategies. Reading and Writing, 17, 537-566.
+
+Allyn, F. A., & Burt, J. S. (1998). Pinch my wig or winch my pig: Spelling, spoonerisms and other language skills. Reading and Writing, 10, 51-74.
+
+Burt, J. S. (1996). Spelling in adults: Orthographic transparency, learning new letter strings and reading accuracy. European Journal of Cognitive Psychology, 8(1), 3-44.
+
+Barry, C. (1994). Spelling routes (or roots or rutes). Handbook of spelling: Theory, process and intervention, 27-49.
+
+Barry, C., & Seymour, P. H. (1988). Lexical priming and sound-to-spelling contingency effects in nonword spelling. The Quarterly Journal of Experimental Psychology Section A, 40(1), 5-40.
+
+Coltheart, M., Curtis, B., Atkins, P., & Haller, M. (2013). Models of reading aloud: Dual-route and parallel-distributed-processing approaches. In Exploring Cognition: Damaged Brains and Neural Networks (pp. 367-407). Psychology Press.
