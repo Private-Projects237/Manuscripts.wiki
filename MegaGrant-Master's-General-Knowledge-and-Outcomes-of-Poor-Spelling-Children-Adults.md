@@ -43,7 +43,36 @@ In terms of a 'specific learning disability', the believe is that it is caused b
 Lastly, in terms of intervention strategies for poor spellers. It is stated by Fulk & Stormont-Spuring, 1995) that '(a) The underlying cognitive issues related to poor spelling -- phonological awareness, language, memory, visual-motor processes, or inefficient study strategies--must be addressed along with instruction that adheres to a developmental sequence, and (b) Students with LD are not likely to spontaneously acquire spelling skill from exposure to literature or invented spelling approach .... structured intervention was essential for growth in spelling (McNaughton, Hughes & Clark, 1994)'.
 
 ### Paper 2
- 
+
+They mention the following facts: that 1) severe developmental reading problems affect about 5-10% of children, 2) 'they are more common in boys than girls', and 3) 'there is a strong genetic influence', usually related to difficulties with phonological decoding (Snowling & Hulme, 2008- idk which of these facts are present in this citation). In terms of how long these difficulties are present, they persist in the schooling years (Snowling, Muter, & Carroll, 2007- idk what grades these include), other studies show there is little 'catch up' in children with spelling and reading impairments (Maughan, Hagell, Ruttern & Yule, 1994; Shaywits et al., 1999). Additionally, having difficulties in reading may lead to less exposure to print, which can exacerbate things later (Cunningham & Stanovich, 1997). 
+
+This papers mentions a **gap** in the literature is that most papers do not focus after 'end of formal schooling'. From the few studies that are available, Rodgers (1986) reported that adolescents and young adults tend to get better at reading comprehension over time. This finding was supported by (Bruck, 1990, 1992) that even in populations with reading difficulties, there can be improvements in reading in some cases with continued education- the most common problem was 'spelling and phoneme awareness'.
+
+The **goal** of this paper was to analyze literacy skills of poor and good readers in adolescents 14/15 and then compare them to their performance at the age of 44/45.
+
+**Results**
+- 'more men in the poor reader sample (73.8%) than in the comparison group of normally developing readers (45.4%)'
+- Poor readers scored markedly less well than normally developing readers on the spelling tests administered in adulthood.
+- 'average spelling levels among poor readers fell 1.76 sds below expectation for this sample at mid-life'.
+- 'Individual differences in spelling remained highly stable in both groups across this 30-year follow-up period. Correlations between adolescent and adult spelling were r = .91 for poor readers and r = .89 for members of the comparison group ...  the negative sign suggest(ed) that poor reader's spelling had fallen further behind that of normally developing readers over the course of the follow-up period.'
+- 'examine predictors of adult spelling in each sample ... in the multivariate analysis only adolescent spelling and the composite measure of print exposure showed independent significant effects'.
+- 'Eighty percent of the poor readers (by contrast with 17% of comparison group members) reported difficulty in writing letters, with 77% typically needing help; 73% (versus 6% in the comparison group) reported difficulty with filling in forms, with 67% typically reliant on help' 
+
+**Discussion**
+
+They emphasize that the paper from (Shaywitz et al., 1999) showed that developmental reading problems persist into early adult life. The findings of this paper are in agreement with this study and others mentioned above. 'Not surprisingly, these continuing difficulties were associated with high levels of impairment in day-to-day literacy-related tasks'.
+
+Studies have shown that coming from 'advantage social backgrounds' can positively influence occupational outcomes in samples with reading disabilities (Maughan, 1995)- but the findings of these studies were not as evident- 'where the severity of poor readers' underlying deficits may override effects of other potentially ameliorating factors'.
+
+Studies have showed that 'exposure to print' is a great predictor of literacy outcomes- Studies by Bruck (1990, 1992) showed that exposure to this in education in 'reading disabled samples' was associated with better reading comprehension- additionally being exposure to more 'literacy demands' in the workplace had similar effects (Rodgers, 1986). The issue that for many poor readers, there is a limit to this exposure by engaging in activities that are not reading relted (Snowling et al., 2007) and an avoidance to settings where this would be common. This paper also confirmed these findings. Therefore 'efforts to encourage children and adolescents with reading difficulties to remain engaged with reading can only be advantageous'.
+
+Other takeaways, attrition in poor readers for this study was higher than controls- and attrition in general is a 'major challenge' because it can increase bias into the analysis. However this paper is confident attrition did not bias their results. 
+
+**A huge take away**: 'these findings only underlie the need for early identification of specific learning difficulties so that appropriate interventions can be put in place before a downward spiral of poor reading and lack of motivation to read becomes established'.
+
+### Paper 3
+
+
 
 # References
 
