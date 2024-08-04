@@ -64,7 +64,7 @@ They emphasize that the paper from (Shaywitz et al., 1999) showed that developme
 
 Studies have shown that coming from 'advantage social backgrounds' can positively influence occupational outcomes in samples with reading disabilities (Maughan, 1995)- but the findings of these studies were not as evident- 'where the severity of poor readers' underlying deficits may override effects of other potentially ameliorating factors'.
 
-Studies have showed that 'exposure to print' is a great predictor of literacy outcomes- Studies by Bruck (1990, 1992) showed that exposure to this in education in 'reading disabled samples' was associated with better reading comprehension- additionally being exposure to more 'literacy demands' in the workplace had similar effects (Rodgers, 1986). The issue that for many poor readers, there is a limit to this exposure by engaging in activities that are not reading relted (Snowling et al., 2007) and an avoidance to settings where this would be common. This paper also confirmed these findings. Therefore 'efforts to encourage children and adolescents with reading difficulties to remain engaged with reading can only be advantageous'.
+Studies have showed that 'exposure to print' is a great predictor of literacy outcomes- Studies by Bruck (1990, 1992) showed that exposure to this in education in 'reading disabled samples' was associated with better reading comprehension- additionally being exposure to more 'literacy demands' in the workplace had similar effects (Rodgers, 1986). The issue that for many poor readers, there is a limit to this exposure by engaging in activities that are not reading related (Snowling et al., 2007) and an avoidance to settings where this would be common. This paper also confirmed these findings. Therefore 'efforts to encourage children and adolescents with reading difficulties to remain engaged with reading can only be advantageous'.
 
 Other takeaways, attrition in poor readers for this study was higher than controls- and attrition in general is a 'major challenge' because it can increase bias into the analysis. However this paper is confident attrition did not bias their results. 
 
@@ -107,3 +107,23 @@ Durguno-lu, A. Y., & Ouml; ney, B. (2002). Phonological awareness in literacy ac
 Fulk, B. M., & Stormont-Spurgin, M. (1995). Spelling interventions for students with disabilities: A review. The Journal of Special Education, 28(4), 488-513.
 
 McNaughton, D., Hughes, C. A., & Clark, K. (1994). Spelling instruction for students with learning disabilities: Implications for research and practice. Learning Disability Quarterly, 17(3), 169-185.
+
+Snowling, M. J., & Hulme, C. (2008). Reading and other specific learning difficulties. Rutter's child and adolescent psychiatry, 802-819.
+
+Snowling, M. J., Muter, V., & Carroll, J. (2007). Children at family risk of dyslexia: a follow‐up in early adolescence. Journal of child psychology and psychiatry, 48(6), 609-618.
+
+Maughan, B., Hagell, A., Rutter, M., & Yule, W. (1994). Poor readers in secondary school. Reading and Writing, 6, 125-150.
+
+Shaywitz, S. E., Fletcher, J. M., Holahan, J. M., Shneider, A. E., Marchione, K. E., Stuebing, K. K., ... & Shaywitz, B. A. (1999). Persistence of dyslexia: The Connecticut longitudinal study at adolescence. Pediatrics, 104(6), 1351-1359.
+
+Cunningham, A. E., & Stanovich, K. E. (1997). Early reading acquisition and its relation to reading experience and ability 10 years later. Developmental psychology, 33(6), 934.
+
+Rodgers, B. (1986). Change in the reading attainment of adults: a longitudinal study. British Journal of Developmental Psychology, 4(1), 1-17.
+
+Bruck, M. (1990). Word-recognition skills of adults with childhood diagnoses of dyslexia. Developmental psychology, 26(3), 439.
+
+Bruck, M. (1992). Persistence of dyslexics' phonological awareness deficits. Developmental psychology, 28(5), 874.
+
+Maughan, B. (1995). Long-term outcomes of developmental reading problems. Child Psychology & Psychiatry & Allied Disciplines.
+
+
