@@ -72,11 +72,28 @@ Other takeaways, attrition in poor readers for this study was higher than contro
 
 ### Paper 3
 
+In older adults (60-70), spelling recognition tasks have been used to determine that 'recognizing a word as correctly spelled is less susceptible to age declines than producing correct spelling (MacKay et al., 1999; Abrams & Stanley)'. The critique for this type of paradigm is the timing aspect- with the words being presented for 50-390 ms, it does not represent real life reading.
+
+In contrast to recognition is spelling, where words are spelled after words are presented verbally. This can be known as spelling retrieval and it is influenced by different factors. We know there are individual differences (variability) in spelling performance, which can be used to create good and bad speller groups. It is thought that poor spellers have difficulties with
+1. 'orthographic representations of words' (Holmes & Malone, 2004)
+2. 'insufficient knowledge about the rules of spelling' (Kamhi & Hinton, 2000)
+3. and 'inadequate phonological awareness' (Allyn & Burt, 1998)
+
+It is then thought these difficulties in poor spellers get compounded by age- so that older spellers will have more spelling difficulties than younger adults, but so far findings are conflicting. They then cite a study by Burt and Butterworth (1996) that 'children who are good spellers may be able to maintain in adulthood their level of spelling knowledge and ability to use phonological information for spelling'.
+
+There are two theories that are use to 'understand the process underlying spelling production'. The first is presented as the traditional one, known as **dual route theories** (Barry, 1994; Barry & Seymore, 1988; Coltheart, 1978; Coltheart et al., 1993). This framework proposes that there is a lexical and nonlexical process, on which either can be used to produce spelling. The lexical process is the ability to retrieve the correct spelling of a word from memory (Ex: Wednesday). The nonlexical process involves using the parts of speech that make up the word to spell it- being able to break down a word into its phonemes to spell it. Obviously both are important but nonlexical is limited to words whose spelling follows how they are pronounces. In cases of 'irregularly-spelled words' such as *yacht*, spelling it using this process will lead to 'phonologically plausible mispellings' (Barry, 1994)'. Thus, the lexical process is 'used for words that are not spelled the way they sound'.
+
+Some jargon to know, the sounds of words means **phonology**, they way they are spelled is **orthography**, and what the words mean is **semantics**. 
 
 
 # References
 
 Sawyer, D. J., & Joyce, M. T. (2006). Research in spelling: Implications for adult basic education. Review of adult learning and literacy, 6, 71-152.
+
+Maughan, B., Messer, J., Collishaw, S., Pickles, A., Snowling, M., Yule, W., & Rutter, M. (2009). Persistence of literacy problems: spelling in adolescence and at mid‐life. Journal of Child Psychology and Psychiatry, 50(8), 893-901.
+
+
+
 
 # References from papers
 
