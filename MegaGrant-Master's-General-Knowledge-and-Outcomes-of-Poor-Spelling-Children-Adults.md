@@ -91,6 +91,9 @@ Some jargon to know, the sounds of words means **phonology**, they way they are 
 - '... these results suggest that being a poor speller is especially problematic in old age, where aging compounds the existing problems cause by poor spelling.'
 - 'good spellers had more accurate recognition of both correctly spelled words and misspelled words than poor spellers, but the two were equivalent in recognizing pseudowords. These findings support the idea that declines in spelling that result from aging are fundamentally different than those caused by individual spelling ability'.
 
+### Paper 4
+
+
 
 
 
