@@ -187,3 +187,11 @@ Barry, C. (1994). Spelling routes (or roots or rutes). Handbook of spelling: The
 Barry, C., & Seymour, P. H. (1988). Lexical priming and sound-to-spelling contingency effects in nonword spelling. The Quarterly Journal of Experimental Psychology Section A, 40(1), 5-40.
 
 Coltheart, M., Curtis, B., Atkins, P., & Haller, M. (2013). Models of reading aloud: Dual-route and parallel-distributed-processing approaches. In Exploring Cognition: Damaged Brains and Neural Networks (pp. 367-407). Psychology Press.
+
+Berninger, V. W., Abbott, R. D., Thomson, J., Wagner, R., Swanson, H. L., Wijsman, E. M., & Raskind, W. (2006). Modeling phonological core deficits within a working memory architecture in children and adults with developmental dyslexia. Scientific Studies of Reading, 10(2), 165-198.
+
+Gregg, N., Coleman, C., Stennett, R. B., & Davis, M. (2002). Discourse complexity of college writers with and without disabilities: A multidimensional analysis. Journal of Learning Disabilities, 35(1), 23-38.
+
+Holmes, V. M., & Castles, A. E. (2001). Unexpectedly poor spelling in university students. Scientific Studies of Reading, 5(4), 319-350.
+
+Steffler, D. J. (2001). Implicit cognition and spelling development. Developmental Review, 21(2), 168-204.
