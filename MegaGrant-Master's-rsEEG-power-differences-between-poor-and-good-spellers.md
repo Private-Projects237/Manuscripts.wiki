@@ -2,10 +2,15 @@ Since many of the research papers that look at this research question get off to
 
 
 1. What are the EEG spectral power differences between children or adults with poor spelling abilities/dyslexic and neurotypical controls?
+2. What are the topographical locations where these differences are used?
+3. What do the authors say these differences mean? Maturational delay or something else entirely? If it is something else entirely then what about their findings support that?
+
+In our initial search 5 papers were found that had some relevant information to one of the questions above. However, more relevant articles were found through in-text citations of these initial 5. Therefore, their information will be available in the section **Other helpful papers** at the bottom. 
+
 
 # How does this work?
 
-Several papers have been chosen based on their accessibility in Google Scholar after choosing terms of best interest in answering the question from above. Information from these papers are available below. Additionally, these papers will also cite other papers that have done similar experiments. For these papers, we will look at them briefly (one by one) then determine if they the papers below did justice in paraphrasing their findings, if so they will be included into the paper as well- if not then we may either include them but present them more accurately or exclude them entirely.
+Several papers have been chosen based on their accessibility in Google Scholar after choosing terms of best interest in answering the question from above. Information from these papers are available below. Additionally, these papers will also cite other papers that have done similar experiments. Those that seem helpful will be summarized and cited in a section below. 
 
 
 # Information from the papers
