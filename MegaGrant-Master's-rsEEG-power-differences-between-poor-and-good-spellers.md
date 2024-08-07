@@ -4,6 +4,8 @@ Since many of the research papers that look at this research question get off to
 1. What are the EEG spectral power differences between children or adults with poor spelling abilities/dyslexic and neurotypical controls?
 2. What are the topographical locations where these differences are used?
 3. What do the authors say these differences mean? Maturational delay or something else entirely? If it is something else entirely then what about their findings support that?
+4. Are the findings from the rsEEG comparable to findings from spectral analysis while engaging in a reading or writing task?
+
 
 In our initial search 5 papers were found that had some relevant information to one of the questions above. However, more relevant articles were found through in-text citations of these initial 5. Therefore, their information will be available in the section **Other helpful papers** at the bottom. 
 
@@ -11,6 +13,27 @@ In our initial search 5 papers were found that had some relevant information to 
 # How does this work?
 
 Several papers have been chosen based on their accessibility in Google Scholar after choosing terms of best interest in answering the question from above. Information from these papers are available below. Additionally, these papers will also cite other papers that have done similar experiments. Those that seem helpful will be summarized and cited in a section below. 
+
+
+# Visual Overview of all Papers (Main effects)
+
+Below is a table created in excel that shows power differences in resting-state EEG conditions between an index group and controls. The control group is being used as a reference, therefore any effects below demonstrate differences in the index group compared to controls. The (+) indicates more power and the (-) represents less power than controls. (/) means there was no statistically significant differences and the blank space means it was not analyzed in the paper. Visually (if ignoring null results) it looks like the index group tends to have excess power for lower frequencies (delta and theta) and attenuated power for alpha. Beta seems to be more mixed. 
+
+
+<img src="https://github.com/user-attachments/assets/7ca194de-3ff5-45e3-b367-09d7e4633209" width="1200">
+
+This table also gives information about relative vs absolute power being used analysis and whether eyes were opened or closed. Also while this sample of 11 papers is too small to make meaningful information from the subgroups of indexed children, it is interesting that the only papers with mostly null results are those of dyslexics!
+
+**Need to come back and add sample size!**
+
+# Visual Overview of all Papers by Topography
+
+The image above informs us of whether one group had more or less power than another for the frequency bands delta, theta, alpha, and beta. However, it does not mention where these differences were occurring? For example, was there more power of theta in the index group in all channel regions or in one specific area. To save space, we will only include topographical locations that were significant and ignore those with null results. Since only paper from above split alpha and beta into segments, we will be removing that from this table to save space.
+
+
+
+
+
 
 
 # Information from the papers
@@ -109,6 +132,12 @@ Methods: two at risk groups and 1 control (~ 3 years Eyes Open)
 
 Results:
 - Children are too young to make use of this information.
+
+
+# Other helpful papers
+
+## Ahn et al., 1980
+
 
 
 
