@@ -35,6 +35,7 @@ The image above informs us of whether one group had more or less power than anot
 
 **Disclaimer: ** This may not be the most accurate- will be going back to papers to confirm the numbers, or may introduce new papers into this sample, which would modify the table above. 
 
+Code for updating the numbers: [ONR Group Differences by Topography](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Group-Differences-by-Topography)
 
 # Information from the papers
 
