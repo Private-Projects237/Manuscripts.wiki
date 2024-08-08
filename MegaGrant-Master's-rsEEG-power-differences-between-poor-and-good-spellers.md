@@ -28,9 +28,10 @@ This table also gives information about relative vs absolute power being used an
 
 # Visual Overview of all Papers by Topography
 
-The image above informs us of whether one group had more or less power than another for the frequency bands delta, theta, alpha, and beta. However, it does not mention where these differences were occurring? For example, was there more power of theta in the index group in all channel regions or in one specific area. To save space, we will only include topographical locations that were significant and ignore those with null results. Since only paper from above split alpha and beta into segments, we will be removing that from this table to save space.
+The image above informs us of whether one group had more or less power than another for the frequency bands delta, theta, alpha, and beta. However, it does not mention where these differences were occurring. For example, was there more power of theta in the index group in all channel regions or in one specific area? The table below took information from 10 papers and used it to construct areas where the index group had statistically more or less power than controls. Greater power was converted to a 1 and lesser power to -1. These values were summed to create the table below. If a number is positive then that means there were more papers reporting that findings of excess in that topographical location and vice versa. Locations around 0 means not many papers found differences there for either direction or they did and they cancelled out. 
 
 
+<img width="618" alt="Screenshot 2024-08-08 at 2 39 22 PM" src="https://github.com/user-attachments/assets/d4bcf9e5-81f0-40e9-9de0-a126c049aeba">
 
 
 
