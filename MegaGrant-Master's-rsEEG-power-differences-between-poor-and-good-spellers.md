@@ -33,7 +33,7 @@ The image above informs us of whether one group had more or less power than anot
 <img width="618" alt="Screenshot 2024-08-08 at 2 39 22 PM" src="https://github.com/user-attachments/assets/d4bcf9e5-81f0-40e9-9de0-a126c049aeba">
 
 
-
+**Disclaimer: ** This may not be the most accurate- will be going back to papers to confirm the numbers, or may introduce new papers into this sample, which would modify the table above. 
 
 
 # Information from the papers
