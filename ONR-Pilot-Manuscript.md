@@ -10,6 +10,10 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 - Explore research from this population that discusses `response inhibition` or maybe `sustained attention`. These seem to be the constructs that are mentioned frequently with the GnG. 
 
 
+## EEG and Response Inhibition
+- Will contain information about EEG analyses (ERPs) and how it related to response inhibition, which could include the Go/NoGo or other paradigms that are similar to it. [ONR ROTC Pilot EEG and Response Inhibition](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-ROTC-Pilot-EEG-and-Response-Inhibition)
+
+
 ## GnG Background
 - [GnG Background Information (Baseline)](https://github.com/Private-Projects237/Manuscripts/wiki/GnG-Background-Information-(Baseline))
 
