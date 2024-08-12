@@ -7,6 +7,7 @@ The function of this page is to describe useful information about **response inh
 3. What topographical locations should be investigated?
 4. (In quotes) Why does this matter?
 5. Are there other types of inhibitions mentioned?
+6. What is missing in the literature or not well understood?
 
 Use the information from here to write the **EEG Response Inhibition** portion of your manuscript.
 
