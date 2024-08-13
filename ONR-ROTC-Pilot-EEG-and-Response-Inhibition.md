@@ -22,6 +22,7 @@ These were the keywords used in Google Scholar:
 
 ## Paper 1
 
+This is a review with the goal of 'utilizing go/no-go and stop signal tasks and electroencephalogry (EEG) to explore cognitive processes **underlying** response inhibition'. 
 
 
 ## References
