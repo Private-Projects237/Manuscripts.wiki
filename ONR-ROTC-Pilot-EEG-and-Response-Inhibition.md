@@ -20,13 +20,17 @@ These were the keywords used in Google Scholar:
 
 # Information from papers
 
-## Paper 1
+## Huster et al., 2013
+
+Cognitive control is what allows for the flexibility to adapt to our ever-changing environment. This comes down to being able to produce strategies for problem solving, switching our attentional allocations, and by doing away with information that can distract from the task at hand- aka 'inhibition of inappropriate response tendencies'. The study for inhibition and how it works became popular because many types of mental illness populations aka ADHD, schizophrenia, or psychopathy really struggle with this.  
+
 
 This is a review with the goal of 'utilizing go/no-go and stop signal tasks and electroencephalogry (EEG) to explore cognitive processes **underlying** response inhibition'. 
 
 
 ## References
 
+Huster, R. J., Enriquez-Geppert, S., Lavallee, C. F., Falkenstein, M., & Herrmann, C. S. (2013). Electroencephalography of response inhibition tasks: functional networks and cognitive contributions. International journal of psychophysiology, 87(3), 217-233.
 
 ## References from the papers
 
