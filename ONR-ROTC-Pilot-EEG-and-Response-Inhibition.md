@@ -27,6 +27,10 @@ Cognitive control is what allows for the flexibility to adapt to our ever-changi
 
 This is a review with the goal of 'utilizing go/no-go and stop signal tasks and electroencephalogry (EEG) to explore cognitive processes **underlying** response inhibition'. 
 
+*GnG overview:*
+
+A way to study response inhibition is by taking part in a task where there is a frequent stimulus that requires a response and a less common stimulus that requires to with
+
 
 ## References
 
