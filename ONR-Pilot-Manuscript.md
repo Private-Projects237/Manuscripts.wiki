@@ -17,6 +17,11 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 - [GnG Background Information (Baseline)](https://github.com/Private-Projects237/Manuscripts/wiki/GnG-Background-Information-(Baseline))
 
 
+## Response Inhibition and P300
+
+- Here we will cite different papers that have investigated the P300 in response inhibition tasks: [ONR Response Inhibition and the P300](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Response-Inhibition-and-the-P300)
+
+
 ## EEG information
 
 - [Segmentation rejection](https://github.com/Private-Projects237/Manuscripts/wiki/Segmentation-Rejection) 
