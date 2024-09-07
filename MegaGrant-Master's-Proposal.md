@@ -23,6 +23,9 @@ We need to know this information because it will help us structure the main port
 
 - Contains information about articles discussing maturational lag: [MegaGrant Master's Maturational Lag](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Maturational-Lag)
 
+## Findings related to Statistically Analyzing rsEEG changes across time
+
+- Contains information from how papers analyze rsEEG changes across time, so developmentally. Use this information to help you figure out how to approach the stats: [MegaGrant Master's rsEEG Changes Across Time Statistically](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-rsEEG-Changes-Across-Time-Statistically) 
 
 ## Findings related to EEG differences between poor spellers and good spellers
 
