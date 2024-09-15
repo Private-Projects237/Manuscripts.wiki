@@ -32,6 +32,10 @@ The main place that will summarize articles and build on ideas from what was rea
 - This page describes the work for the KBB new dry-EEG sample redesign: [KBB dry-EEG redesign](https://github.com/Private-Projects237/Manuscripts/wiki/KBB-dry%E2%80%90EEG-redesign)
 
 
+## Zotero
+
+- Colleagues have expressed disproval in not using a reference manager. Thus, here we will outline how to use Zotero: [Zotero Reference Manager](https://github.com/Private-Projects237/Manuscripts/wiki/Zotero-Reference-Manager)
+
 
 ## Additional Sources
 
