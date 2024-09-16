@@ -72,3 +72,25 @@ If you choose to use it, it functions very similar to Scrivener, except it is fo
 
 <img width="386" alt="Screenshot 2024-09-15 at 8 30 12 PM" src="https://github.com/user-attachments/assets/cd78e75e-ebf0-4356-82ee-2631e31decd0">
 
+## Zotero in Microsoft Word
+
+- After installing Zotero, this tab becomes available in Microsoft Word. If you don't see it, please watch this YouTube video: [How To Use Zotero](https://www.youtube.com/watch?v=JG7Uq_JFDzE)
+
+- When you click on this tab, these buttons will be present. Click on the 'Add/Edit Citation' button. You will then see a list of citation styles to use. We will be using *American Psychological Association (APA) 7th edition*. A red search bar then becomes visible, you can now type in the name of the article you are interested in citing. This will create **in-text citations** with the parentheses. If you want to add more in-text citations to that same sentence with a citation, you can click in the in-text citation then click on 'Add/Edit Citation'. This will bring up the red bar again and you can search for more items.  
+
+- To create your bibliography or reference list, first identify the page you want this information to be placed. Then, click on 'Add/Edit Bibliography'. After that you are done! Essentially, all citations that have been introduced through the 'Add/Edit Citation' button will now have a full reference in that location. Additionally, adding any additional in-text citation will instantly result in the full citation appear and in alphabetical order! 
+
+- If you deleted an in-text citation or remove one from several in-text citations in a sentence, then afterwards click on the refresh page a few times for the bibliography to update. If a message comes up with yes or no, click on no. 
+
+
+#### Zotero Tab
+<img width="390" alt="Screenshot 2024-09-15 at 8 48 56 PM" src="https://github.com/user-attachments/assets/0face6ed-d851-4099-b6e5-f95a6d4f42bc">
+
+
+#### Zotero Buttons
+<img width="338" alt="Screenshot 2024-09-15 at 8 50 46 PM" src="https://github.com/user-attachments/assets/32ae34dd-9a80-44c7-a42a-842462e74dc4">
+
+#### Zotero Red Bar
+
+<img width="600" alt="Screenshot 2024-09-15 at 9 01 04 PM" src="https://github.com/user-attachments/assets/f371914c-71dd-4ecc-8718-732521d57111">
+
