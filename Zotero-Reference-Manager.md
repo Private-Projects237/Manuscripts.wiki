@@ -57,3 +57,7 @@ If you choose to use it, it functions very similar to Scrivener, except it is fo
 - Click on the plugin (the connector) on the side of the URL. It will instantly download and save the citation in Zotero. 
 
 <img width="500" alt="Screenshot 2024-09-15 at 7 48 32 PM" src="https://github.com/user-attachments/assets/cd9cfb23-9f05-49db-b4b3-679bfc26d8c3">
+
+## Duplicate citations.
+
+- If you click on the 'Duplicate Items' on the left, we will see all of the references that appear more than once in your library. You can then chosen with version of the item you can choose as the master item. Select the one that has the most information and then click on Merge. The item will then be removed from the duplicates page, meaning there is no longer any duplicates of that citation. 
