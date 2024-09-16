@@ -58,6 +58,17 @@ If you choose to use it, it functions very similar to Scrivener, except it is fo
 
 <img width="500" alt="Screenshot 2024-09-15 at 7 48 32 PM" src="https://github.com/user-attachments/assets/cd9cfb23-9f05-49db-b4b3-679bfc26d8c3">
 
-## Duplicate citations.
+## Duplicate Citations.
 
 - If you click on the 'Duplicate Items' on the left, we will see all of the references that appear more than once in your library. You can then chosen with version of the item you can choose as the master item. Select the one that has the most information and then click on Merge. The item will then be removed from the duplicates page, meaning there is no longer any duplicates of that citation. 
+
+## Citation Collections
+
+- Collections are folders where you can add specific citations into it. You can create as many collections as you like. References can be dropped into multiple collections. You can then go into 'Library', where it stores your citations and you can manually organize them into your collections. Name them based on the projects you are working on. Clicking on 'Unfiled Items' shows the references that have not been added to any specific collection. You can also have collections inside of collections. These are known as sub-collection. 
+
+## Adding Tags
+
+- You can click on any reference in Zotero and then select the tags icon. You can add any tag you like. All created tags will appear on the bottom left side of Zotero. You should really think about what tags would be most appropriate for papers and then standardize it. 
+
+<img width="386" alt="Screenshot 2024-09-15 at 8 30 12 PM" src="https://github.com/user-attachments/assets/cd78e75e-ebf0-4356-82ee-2631e31decd0">
+
