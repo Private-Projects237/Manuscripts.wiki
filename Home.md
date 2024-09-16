@@ -2,7 +2,7 @@ This is the main hub for the documentation of the manuscripts that are currently
 
 1) To contain the interpretation of research articles and their summaries for each manuscript that is currently underway.
 
-2) To quickly link to excel files saved in OneDrive that contain information of the articles that have been read/skimmed that contained important information that will be referenced in the manuscripts.
+2) To layout the organization of references using Zotero.
 
 3) To provide a template for the writing process in Scrivener. 
 
@@ -15,11 +15,11 @@ The main takeaway from this page is to standardized the process of writing manus
 
 
 
-## Keeping track of papers that were read
+## Keeping track of papers that were read (Zotero)
 
 We need to also standardized the organization of papers read for the manuscripts. We need to identify which papers have already been read and give a summary of what the papers contain. Additionally it is important to identify what specific information from each paper will be useful to mention in a section of the manuscript. 
 
-To organize this information, we should use DropBox. This can be accessed by login into your Microsoft 365 using you cougarnet email. Once there, click on OneDrive and there is a folder called `Literature Search Excel` that will contain that information. [OneDrive](https://uofh-my.sharepoint.com/personal/lledesma_cougarnet_uh_edu/_layouts/15/onedrive.aspx?view=0).
+To organize this information, we should use **Zotero**. This is a popular reference manager that will be saved locally on your computer and will contain references used for all paper. More information is available here: [Zotero Reference Manager](https://github.com/Private-Projects237/Manuscripts/wiki/Zotero-Reference-Manager)
 
 
 ## Manuscripts underwork
@@ -30,11 +30,6 @@ The main place that will summarize articles and build on ideas from what was rea
 - This page describes the work for the ONR Pilot GnG behavioral and EEG analysis: [ONR Pilot Manuscript](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Pilot-Manuscript)
 
 - This page describes the work for the KBB new dry-EEG sample redesign: [KBB dry-EEG redesign](https://github.com/Private-Projects237/Manuscripts/wiki/KBB-dry%E2%80%90EEG-redesign)
-
-
-## Zotero
-
-- Colleagues have expressed disproval in not using a reference manager. Thus, here we will outline how to use Zotero: [Zotero Reference Manager](https://github.com/Private-Projects237/Manuscripts/wiki/Zotero-Reference-Manager)
 
 
 ## Additional Sources
