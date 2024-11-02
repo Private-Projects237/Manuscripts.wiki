@@ -28,7 +28,7 @@ These were the keywords used in Google Scholar:
 1. n=35 (repeated measures, block conditions)
 2. Nback: Black letters presented on a grey screen. They were presented for 500 ms followed by 2000 ms inter-stimulus interval. 
 3. Conditions: Three conditions (0-back, 1-back, 2-back). 3-back not used because it's too hard. 
-4. Trial Num: 3 conditions * 4 sessions * 2 repetitions * 48 trials = 1152 trials
+4. Trial Num: Each condition 4 sessions * 2 repetitions * 48 trials = 384 trials. All three conditions = 1152
 5. Proportion: 1/3 target: 2/3 non-target
 6. Not mentioned
 7. Did not analyze P300's but showed graphs of the difference between target and non-target trials for Fz, FCz, and Pz. They all produced P300s. 
@@ -37,9 +37,9 @@ These were the keywords used in Google Scholar:
 
 ### Wild-Wall et al., 2011
 
-1. 90 males.
-2. Alphabet letters
-3. 2-back condition only
+1. n=90 males.
+2. Nback: Alphabet letters
+3. Conditions: 2-back condition only
 4. 388 trials
 5. 20% target and 80% non-target
 6. Not mentioned
@@ -49,6 +49,22 @@ These were the keywords used in Google Scholar:
 
 <img width="350" alt="Screenshot 2024-11-02 at 12 15 36 AM" src="https://github.com/user-attachments/assets/9ec3196f-4a5e-41b0-a237-ab9aa4d5d50e">
 
+## Evans et al., 2011
+
+1. n=20 (repeated measures)
+2. 1-back and 2-back; both had auditory and visual versions.
+3. Trial Num: 2-back condition had 250 trials with 60 matches (24%)
+4. Conditions: (1-back, 2-bac)
+5. Proportion: 24% target 76% non-target
+6. Trials Needed: Does not say 
+7. Just stated 'parietal region' but did not specify electrodes used. The graph indicates Pz. 
+8. Took probability values, Greenhouse-Geisser correction, then put then in a repeated analysis of covariance, with the modality (visual, auditory) and load (1-back, 2-back) as within subject factors. They report their findings as probabilities (pr- i think). 
+9. 'Using P3b amplitude at Pz as the dependent variable,' they used a repeated measures ANOVA to real two main effects. They also showed their results nicely in tables. 
+
+| P3b amplitudes larger in Parietal  | P300 at Pz | Accuracy, RT, P3b Table|
+| ------------- | ------------- |-----|
+| <img width="444" alt="Screenshot 2024-11-02 at 12 39 47 AM" src="https://github.com/user-attachments/assets/544f728e-9c77-43aa-9b24-27d9af57a8b6">| <img width="401" alt="Screenshot 2024-11-02 at 12 40 33 AM" src="https://github.com/user-attachments/assets/605ae920-fcce-425e-90fc-2bacdab753e7">  | <img width="474" alt="Screenshot 2024-11-02 at 12 43 05 AM" src="https://github.com/user-attachments/assets/c40ffcea-e628-4aa4-a184-fc99751d9bea">|
+
 
 
 
@@ -56,9 +72,11 @@ These were the keywords used in Google Scholar:
 
 - Brouwer, A. M., Hogervorst, M. A., Van Erp, J. B., Heffelaar, T., Zimmerman, P. H., & Oostenveld, R. (2012). Estimating workload using EEG spectral power and ERPs in the n-back task. Journal of neural engineering, 9(4), 045008.
 
-- Wild-Wall, N., Falkenstein, M., & Gajewski, P. D. (2011). Age-related differences in working memory performance in a 2-back task. Frontiers in Psychology, 2, 186.
+
 
 ## References from papers
 
+- Wild-Wall, N., Falkenstein, M., & Gajewski, P. D. (2011). Age-related differences in working memory performance in a 2-back task. Frontiers in Psychology, 2, 186.
 
+- Evans, J. L., Selinger, C., & Pollak, S. D. (2011). P300 as a measure of processing capacity in auditory and visual domains in specific language impairment. Brain research, 1389, 93-102.
 
