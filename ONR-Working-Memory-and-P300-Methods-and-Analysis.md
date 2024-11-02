@@ -132,8 +132,7 @@ Watter et al., 2001
 
 | Nback Accuracy | Nback RT | P300 | 
 | ------------- | ------------- | ------------- |
-| <img width="518" alt="Screenshot 2024-11-02 at 4 20 05 PM" src="https://github.com/user-attachments/assets/96899699-f64a-4da7-8e5f-277c05b1c95b">| <img width="515" alt="Screenshot 2024-11-02 at 4 20 26 PM" src="https://github.com/user-attachments/assets/e69135ee-3ea8-49ad-8f30-6c2cec2c2f06">| <img width="581" alt="Screenshot 2024-11-02 at 4 21 14 PM" src="https://github.com/user-attachments/assets/b041d476-85a3-4ef9-97b2-235a6dbe324d">
-|
+| <img width="518" alt="Screenshot 2024-11-02 at 4 20 05 PM" src="https://github.com/user-attachments/assets/96899699-f64a-4da7-8e5f-277c05b1c95b">| <img width="515" alt="Screenshot 2024-11-02 at 4 20 26 PM" src="https://github.com/user-attachments/assets/e69135ee-3ea8-49ad-8f30-6c2cec2c2f06">| <img width="581" alt="Screenshot 2024-11-02 at 4 21 14 PM" src="https://github.com/user-attachments/assets/b041d476-85a3-4ef9-97b2-235a6dbe324d">|
 
 
 ## References
@@ -156,6 +155,8 @@ Watter et al., 2001
 
 
 ## P300 Quality Control References
+
+- This paper will not be discussed here but will be available in the P300 Overview wiki page.
 
 - Duncan, C. C., Barry, R. J., Connolly, J. F., Fischer, C., Michie, P. T., Näätänen, R., ... & Van Petten, C. (2009). Event-related potentials in clinical research: guidelines for eliciting, recording, and quantifying mismatch negativity, P300, and N400. Clinical neurophysiology, 120(11), 1883-1908.
 
