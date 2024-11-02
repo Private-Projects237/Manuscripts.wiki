@@ -14,6 +14,20 @@ This wiki page is to keep track of some of the methods used for Nback and P300 p
 
 Use the information from here to help justify how you went about preprocessing and analyzing the Nback data. 
 
+## Template:
+
+1. sample size:
+2. Nback: 
+3. Conditions:
+4. Trial Num:
+5. Proportion: 
+6. Trials Needed for P300:
+7. P300 electrode:
+8. Nback analysis:
+9. P300 analysis:
+
+
+
 ## Key words used
 
 These were the keywords used in Google Scholar:
@@ -34,6 +48,10 @@ These were the keywords used in Google Scholar:
 7. Did not analyze P300's but showed graphs of the difference between target and non-target trials for Fz, FCz, and Pz. They all produced P300s. 
 8. They took trials and categorized them as 'hit', 'miss', 'correct rejection', 'false alarm'. They then took all the correct trials and divided it by the total number of trials, which they called fraction correct... I think this is stupid but w/e, average performance of 2-back was 0.89. They used a repeated measures ANOVA to compare faction correct across the three Nback conditions. They did another analysis where they compared the proportion of correct trials by trial type using repeated measures ANOVA. Lastly, they used repeated measures ANOVA to compare reaction time across the three Nback conditions. 
 9. Hard to say, this was more of a EEG ML paper. 
+
+| P300 at Pz   | 
+| ------------- | 
+| <img width="501" alt="Screenshot 2024-11-02 at 12 45 58 AM" src="https://github.com/user-attachments/assets/e34b0b46-aa3f-42e6-aa5c-0c97865903a8">|
 
 ### Wild-Wall et al., 2011
 
@@ -66,6 +84,24 @@ These were the keywords used in Google Scholar:
 | <img width="444" alt="Screenshot 2024-11-02 at 12 39 47 AM" src="https://github.com/user-attachments/assets/544f728e-9c77-43aa-9b24-27d9af57a8b6">| <img width="401" alt="Screenshot 2024-11-02 at 12 40 33 AM" src="https://github.com/user-attachments/assets/605ae920-fcce-425e-90fc-2bacdab753e7">  | <img width="474" alt="Screenshot 2024-11-02 at 12 43 05 AM" src="https://github.com/user-attachments/assets/c40ffcea-e628-4aa4-a184-fc99751d9bea">|
 
 
+Watter et al., 2001
+
+1. sample size: n=13 but 4 from this were excluded from ERP analysis due to insufficient trial numbers. 
+2. Nback: Same circular target (fixed) but presented on different locations on a screen. N-back was based on the the shape appearing in the same position it was shown two trials back.
+3. Conditions: 0-back, 1-back, 2-back, 3-back in this order
+4. Trial Num: Each condition had 75+ trials * 3 blocks = 225 trials
+5. Proportion: 1/3 match; 2/3 non-match
+6. Trials Needed for P300: minimum 40 artifact free trials required per condition.
+7. P300 electrode: Compared P300 with Fz, Cz, and Pz, with Pz creating the largest amplitude. 
+8. Nback analysis: two-way (N-back task (4) X matching condition (2)) ANOVA with Geisser-Greenhose correction for mean reaction time and accuracy. 
+9. P300 analysis: P300 amplitude analyzed with a three-way (N-back (4) x Match Condition (2) x Electrode (3)) ANOVA, with Geisser Greenhouse correction. They don't report main effects, just say that P300 peak amplitude was largest in the parietal region and decreased from 0-back to 3-back. 
+
+
+| Nback Performance (Accuracy and RT) | P300 at Cz and Pz | P300 Amplitude across Topography |
+| ------------- | ------------- |-----|
+| <img width="433" alt="Screenshot 2024-11-02 at 11 45 19 AM" src="https://github.com/user-attachments/assets/9cb50398-90bc-4cea-b23e-20377d3b11e6">| <img width="444" alt="Screenshot 2024-11-02 at 11 47 10 AM" src="https://github.com/user-attachments/assets/f0c4543a-d9b5-42ef-b5a5-2ccf8b4bc749"> | <img width="403" alt="Screenshot 2024-11-02 at 11 48 23 AM" src="https://github.com/user-attachments/assets/186552c7-0512-4afe-a74b-7f8ded9542cb">|
+
+
 
 
 ## References
@@ -79,4 +115,6 @@ These were the keywords used in Google Scholar:
 - Wild-Wall, N., Falkenstein, M., & Gajewski, P. D. (2011). Age-related differences in working memory performance in a 2-back task. Frontiers in Psychology, 2, 186.
 
 - Evans, J. L., Selinger, C., & Pollak, S. D. (2011). P300 as a measure of processing capacity in auditory and visual domains in specific language impairment. Brain research, 1389, 93-102.
+
+- Watter, S., Geffen, G. M., & Geffen, L. B. (2001). The n-back as a dual-task: P300 morphology under divided attention. Psychophysiology, 38(6), 998-1003. 
 
