@@ -101,6 +101,22 @@ Watter et al., 2001
 | ------------- | ------------- |-----|
 | <img width="433" alt="Screenshot 2024-11-02 at 11 45 19 AM" src="https://github.com/user-attachments/assets/9cb50398-90bc-4cea-b23e-20377d3b11e6">| <img width="444" alt="Screenshot 2024-11-02 at 11 47 10 AM" src="https://github.com/user-attachments/assets/f0c4543a-d9b5-42ef-b5a5-2ccf8b4bc749"> | <img width="403" alt="Screenshot 2024-11-02 at 11 48 23 AM" src="https://github.com/user-attachments/assets/186552c7-0512-4afe-a74b-7f8ded9542cb">|
 
+### Scharinger et a., 2017
+
+
+1. sample size: n=20
+2. Nback: Digits 1-9, except 7 were shown on eight outer positions of a 3x3 grid. Participants had to look at the center of the screen. They were instructed to press a key if the stimulus they saw matched one n-steps back.
+3. Conditions: Four N-back levels (1-back, 2-back, 3-back, 4-back) and there were three task conditions (digit value, position, form). The 4-back later becomes excluded from further analysis. 
+4. Trial Num: 12 different task conditions had 3 blocks each, with 34 trials in each block. So 3 x 34 = 102 trials. 
+5. Proportion: 1/3 matches and 2/3 mismatches
+6. Trials Needed for P300: At least 50 artifact-free data epochs. They site someone saying these are known recommendations for conducting P300 data analysis (Duncan et al.,2009).
+7. P300 electrode: Pz
+8. Nback analysis: For RT correct trials, they used a one-factorial repeated-measures ANOVA for the factor WM-load. I think they also used the same for accuracy. 
+9. P300 analysis: They used a two-factorial repeated-measures ANOVA with factors task (N-back, Dspan, Ospan) and WM-load (low, medium, high). 
+
+| Nback Accuracy and RT | P300 at Pz | 
+| ------------- | ------------- |
+| <img width="477" alt="Screenshot 2024-11-02 at 3 17 03 PM" src="https://github.com/user-attachments/assets/6788ca86-69db-4c25-8bcc-458a4e4db6c9">| <img width="542" alt="Screenshot 2024-11-02 at 3 18 27 PM" src="https://github.com/user-attachments/assets/482f64f8-7958-42da-8217-289d054b68be"> | 
 
 
 
@@ -117,4 +133,15 @@ Watter et al., 2001
 - Evans, J. L., Selinger, C., & Pollak, S. D. (2011). P300 as a measure of processing capacity in auditory and visual domains in specific language impairment. Brain research, 1389, 93-102.
 
 - Watter, S., Geffen, G. M., & Geffen, L. B. (2001). The n-back as a dual-task: P300 morphology under divided attention. Psychophysiology, 38(6), 998-1003. 
+
+- Scharinger, C., Soutschek, A., Schubert, T., & Gerjets, P. (2017). Comparison of the working memory load in N-back and working memory span tasks by means of EEG frequency band power and P300 amplitude. Frontiers in human neuroscience, 11, 6.
+
+
+
+
+## P300 Quality Control References
+
+- Duncan, C. C., Barry, R. J., Connolly, J. F., Fischer, C., Michie, P. T., Näätänen, R., ... & Van Petten, C. (2009). Event-related potentials in clinical research: guidelines for eliciting, recording, and quantifying mismatch negativity, P300, and N400. Clinical neurophysiology, 120(11), 1883-1908.
+
+
 
