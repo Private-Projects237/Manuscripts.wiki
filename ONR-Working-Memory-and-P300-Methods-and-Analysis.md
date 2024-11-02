@@ -118,6 +118,22 @@ Watter et al., 2001
 | ------------- | ------------- |
 | <img width="477" alt="Screenshot 2024-11-02 at 3 17 03 PM" src="https://github.com/user-attachments/assets/6788ca86-69db-4c25-8bcc-458a4e4db6c9">| <img width="542" alt="Screenshot 2024-11-02 at 3 18 27 PM" src="https://github.com/user-attachments/assets/482f64f8-7958-42da-8217-289d054b68be"> | 
 
+Baker et al., 2019
+
+1. sample size: n=63
+2. Nback: It was an n-back with non-verbal emotional stimuli, which included the facial expression of actors (neutral, happy, or angry) and there were also letters. There were 6 emotional blocks of 45 trials each, and 6 non-emotional (letters) blocks. It looks like a block was comprised of 15 trials showing a facial expression (neutral, happy, angry)- 1/3 of trials within a block were targets and the rest non-targets. This task makes no fucking sense.  
+3. Conditions: 1-back and 2-back. 
+4. Trial Num: Hard to say- the task is confusing
+5. Proportion: 1/3 target 2/3 non-target
+6. Trials Needed for P300: Not mentioned
+7. P300 electrode: An average of Cp1, Cpz, Cp2, P1, Pz and P2
+8. Nback analysis:  
+9. P300 analysis: 
+
+| Nback Accuracy | Nback RT | P300 | 
+| ------------- | ------------- | ------------- |
+| <img width="518" alt="Screenshot 2024-11-02 at 4 20 05 PM" src="https://github.com/user-attachments/assets/96899699-f64a-4da7-8e5f-277c05b1c95b">| <img width="515" alt="Screenshot 2024-11-02 at 4 20 26 PM" src="https://github.com/user-attachments/assets/e69135ee-3ea8-49ad-8f30-6c2cec2c2f06">| <img width="581" alt="Screenshot 2024-11-02 at 4 21 14 PM" src="https://github.com/user-attachments/assets/b041d476-85a3-4ef9-97b2-235a6dbe324d">
+|
 
 
 ## References
@@ -136,7 +152,7 @@ Watter et al., 2001
 
 - Scharinger, C., Soutschek, A., Schubert, T., & Gerjets, P. (2017). Comparison of the working memory load in N-back and working memory span tasks by means of EEG frequency band power and P300 amplitude. Frontiers in human neuroscience, 11, 6.
 
-
+- Barker, R. M., & Bialystok, E. (2019). Processing differences between monolingual and bilingual young adults on an emotion n-back task. Brain and cognition, 134, 29-43.
 
 
 ## P300 Quality Control References
