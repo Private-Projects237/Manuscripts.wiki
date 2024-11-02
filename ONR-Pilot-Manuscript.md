@@ -22,9 +22,13 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 - Here we will cite different papers that have investigated the P300 in response inhibition tasks: [ONR Response Inhibition and the P300](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Response-Inhibition-and-the-P300)
 
 
-## Working Memory and P300
+## Working Memory and P300 (Background)
 
 - Here we will cite different papers that have investigate the P300 in working memory while prioritizing Nback [ONR Working Memory and the P300](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Working-Memory-and-the-P300)
+
+## Working Memory and P300n (Methods-Analysis)
+
+- Here we will cite different papers that have analyzed the P300 in Nback tasks. There will also be a focus on the methods section since that is needed to make sense of the analysis [ONR Working Memory and P300 Methods and Analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Working-Memory-and-P300-Methods-and-Analysis)
 
 
 ## EEG information
