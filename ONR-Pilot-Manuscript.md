@@ -22,6 +22,11 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 - Here we will cite different papers that have investigated the P300 in response inhibition tasks: [ONR Response Inhibition and the P300](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Response-Inhibition-and-the-P300)
 
 
+## Working Memory and P300
+
+- Here we will cite different papers that have investigate the P300 in working memory while prioritizing Nback [ONR Working Memory and the P300](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Working-Memory-and-the-P300)
+
+
 ## EEG information
 
 - [Segmentation rejection](https://github.com/Private-Projects237/Manuscripts/wiki/Segmentation-Rejection) 
