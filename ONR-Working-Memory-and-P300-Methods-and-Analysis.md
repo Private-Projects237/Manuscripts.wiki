@@ -118,17 +118,17 @@ Watter et al., 2001
 | ------------- | ------------- |
 | <img width="477" alt="Screenshot 2024-11-02 at 3 17 03 PM" src="https://github.com/user-attachments/assets/6788ca86-69db-4c25-8bcc-458a4e4db6c9">| <img width="542" alt="Screenshot 2024-11-02 at 3 18 27 PM" src="https://github.com/user-attachments/assets/482f64f8-7958-42da-8217-289d054b68be"> | 
 
-Baker et al., 2019
+### Baker et al., 2019
 
 1. sample size: n=63
-2. Nback: It was an n-back with non-verbal emotional stimuli, which included the facial expression of actors (neutral, happy, or angry) and there were also letters. There were 6 emotional blocks of 45 trials each, and 6 non-emotional (letters) blocks. It looks like a block was comprised of 15 trials showing a facial expression (neutral, happy, angry)- 1/3 of trials within a block were targets and the rest non-targets. This task makes no fucking sense.  
+2. Nback: It was an n-back with non-verbal emotional stimuli, which included the facial expression of actors (neutral, happy, or angry) with letters embedded over there. There were two N-back conditions, and the targets were letters that matched 2 letters back. Each condition had blocks and each block had 45 trials where 15 trials had neutral faces, 15 had happy faces, and 15 had angry faces. 
 3. Conditions: 1-back and 2-back. 
-4. Trial Num: Hard to say- the task is confusing
+4. Trial Num: Each condition had 6 blocks with 45 trials = 270
 5. Proportion: 1/3 target 2/3 non-target
 6. Trials Needed for P300: Not mentioned
 7. P300 electrode: An average of Cp1, Cpz, Cp2, P1, Pz and P2
-8. Nback analysis:  
-9. P300 analysis: 
+8. Nback analysis: Analyzed using a 2-way ANOVA for group (idk the levels), WM load (1-back, 2-back), and trial type (target, non-target). 
+9. P300 analysis: Were analyzed using a 3-way ANOVA for group, WM load, and trial type. 
 
 | Nback Accuracy | Nback RT | P300 | 
 | ------------- | ------------- | ------------- |
