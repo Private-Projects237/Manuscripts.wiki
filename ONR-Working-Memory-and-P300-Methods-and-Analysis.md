@@ -135,10 +135,37 @@ Watter et al., 2001
 | <img width="518" alt="Screenshot 2024-11-02 at 4 20 05 PM" src="https://github.com/user-attachments/assets/96899699-f64a-4da7-8e5f-277c05b1c95b">| <img width="515" alt="Screenshot 2024-11-02 at 4 20 26 PM" src="https://github.com/user-attachments/assets/e69135ee-3ea8-49ad-8f30-6c2cec2c2f06">| <img width="581" alt="Screenshot 2024-11-02 at 4 21 14 PM" src="https://github.com/user-attachments/assets/b041d476-85a3-4ef9-97b2-235a6dbe324d">|
 
 
+### Chen et al., 2008
+
+1. sample size: n = 60
+2. Nback: They did N-back tasks (0-back, 1-back, 2-back). The stimuli were twenty words that are frequently used. 
+3. Conditions: The conditions seem straight forward, it is just related to the N-back target rule.
+4. Trial Num: Experimental blocks contained 64 trials (20 target and 44 non-target)
+5. Proportion: ~30% Target and ~70% Non-target
+6. Trials Needed for P300: At least 25 clean correct trials
+7. P300 electrode: Doesn't really say.. maybe all of them of the 32 electrodes?
+8. Nback analysis: They used an ANOVA to analyze response time and error rate with the between subject Task (spatial, verbal) and the within subject factors Stimulus (match, nonmatch), and N-back (0,1,2).
+9. P300 analysis: It looks like they compared the difference of the P300 between N-back conditions- idk what they did but it is called shift effects. 
+
+### Ren et al., 2023
+
+1. sample size: 25 healthy college students
+2. Nback: It is a visual b-back digital task where the stimuli were numbers. 
+3. Conditions: 1-back, 2-back, and 3-back. 
+4. Trial Num: Each test included 200 trials with 40 target stimuli. 
+5. Proportion: ~17% Target and ~83% Non-Target
+6. Trials Needed for P300: At least 15 clean correct trials
+7. P300 electrode: Fz, F3, F4, Pz, P3, P4, Cz, C3, C4
+8. Nback analysis: Reaction Time and accuracy (ratio of incorrect responses/total target trials and other accuracy measures) were investigated through a repeated measures ANOVA for three load levels.
+9. P300 analysis: A three-way repeated measures ANOVA was used to analyze ERP components (P2, N2, P3, NSW) by the three loads (1-back, 2-back, 3-back), trial types (target and non-target), and electrodes (Fz, F3, F4, Pz, P3, P4, Cz, C3, C4).
+
 ## References
 
 - Brouwer, A. M., Hogervorst, M. A., Van Erp, J. B., Heffelaar, T., Zimmerman, P. H., & Oostenveld, R. (2012). Estimating workload using EEG spectral power and ERPs in the n-back task. Journal of neural engineering, 9(4), 045008.
 
+- Chen, Y. N., Mitra, S., & Schlaghecken, F. (2008). Sub-processes of working memory in the N-back task: An investigation using ERPs. Clinical Neurophysiology, 119(7), 1546-1559.
+
+- Ren, M., Xu, J., Li, Y., Wang, M., Georgiev, G., Shen, L., ... & Shan, C. (2023). Neural signatures for the n-back task with different loads: an event-related potential study. Biological Psychology, 177, 108485.
 
 
 ## References from papers
