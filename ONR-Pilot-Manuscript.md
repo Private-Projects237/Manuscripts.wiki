@@ -31,6 +31,10 @@ At the time of creating this page, we have 22 Pilot IDs, however not all of them
 - Here we will cite different papers that have analyzed the P300 in Nback tasks. There will also be a focus on the methods section since that is needed to make sense of the analysis [ONR Working Memory and P300 Methods and Analysis](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Working-Memory-and-P300-Methods-and-Analysis)
 
 
+## Working Memory and P300 (Discussion)
+
+- Here we will cite papers from previous sections and summarize how they approached writing the conclusion/discussion section. [ONR Working Memory and P300 Discussion](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Working-Memory-and-P300-Discussion)
+
 ## EEG information
 
 - [Segmentation rejection](https://github.com/Private-Projects237/Manuscripts/wiki/Segmentation-Rejection) 
