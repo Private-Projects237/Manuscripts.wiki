@@ -14,8 +14,9 @@
 ## Results
 
 Our analyses for this manuscript focused on the following
+
 - What is the prevalence of DD using different CFM cut-offs?
 - From those with reported difficulties, what domains are driving it and how is that modulated by age and sex?
 - From children with seeing, hearing, or movement difficulties, how many of them have assistive equipment?
 
-- [CFM Articles for the Results](https://github.com/Private-Projects237/Manuscripts/wiki/CFM-Articles-for-the-Results)
+[CFM Articles for the Results](https://github.com/Private-Projects237/Manuscripts/wiki/CFM-Articles-for-the-Results)
