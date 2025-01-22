@@ -1,6 +1,10 @@
 # Overview
 
-Here we will be writing some summaries or quoting important information from key articles that can be used to write the results section of the manuscript. The results section will be contextualizing the results from the CFM analyses to other available literature.
+Here we will be writing some summaries or quoting important information from key articles that can be used to write the results section of the manuscript. The results section will be contextualizing the results from the CFM analyses to other available literature. We really need to identify information that ties back in to the three analyses in the manuscript which are:
+
+1. What is the prevalence of DD in rural Zambia?
+2. What are the characteristics of DD and how is that modulated by age and sex?
+3. What is the prevalence of assistive equipment in the children with seeing, hearing, and moving problems?
 
 Directions that we could go with this are:
 1. Comparing this information to the intent of the developers of the CFM
