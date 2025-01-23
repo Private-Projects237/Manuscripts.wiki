@@ -67,6 +67,64 @@ Key takeaways are how it is better to estimate disability from asking questions 
 
 ## Part 3: Comparing this info to other countries
 
+### Dunneet al., 2022
+
+- "This study utilised the 2015 version of the **tool for 2-4-year-olds**, comprising ten questions assessing vision, hearing, mobility, communication, learning, playing and controlling behavior. "
+
+- " Functional difficulty prevalence among HIV-unexposed children was 4.2% (95% CI: 3.2, 5.2%)(n=67). Of those with a functional difficulty, 16.4% (95%CI: 9.0%, 25.4%)(n=11) had a severe functional difficulty (cohort prevalence 0.7% (95% CIL 0.3, 1.1%))." - This was out of 1606 children. They said this 4.2% prevalence is **consistent with other studies** and cited: *The development and testing of a module on child functioning for identifying children with disabilities on surveys. III: Field testing*
+
+| DD Prevalence in CFM2-4 in Zimbabwe|
+|------------------------------------|
+|<img width="797" alt="Screenshot 2025-01-22 at 7 36 53 PM" src="https://github.com/user-attachments/assets/8b1ac8ca-41e1-46be-b8b4-5b90704281c7" />|
+
+
+- "Following the excluded 'controlling behavior' domain, most functional difficulty was driven by 'playing' domain, followed by 'learning and cognition'."
+
+### Mactaggart et al., 2016
+
+- "Two population-based surveys of disability including people of all ages were conducted...in Cameroon (2013) and India (2014)".
+
+- "The sample-size was calculated using a conservative expected all-age prevalence of moderate/severe hearing, vision and physical impairment of 4%. A minimum all-age sample-size of 4056 per country was calculated, assuming 20% precision, 95% confidence, a design effect of 1.5 and 20% non-response".
+
+- "Two thirds of the sample in Cameroon reported at least some difficulty in at least one domains (63.9%, 95% CI 60.0-67.6), compared with one third in India (39.9%, 30.8-39.2)."
+
+- "In Cameroon..., 8.9% (7.1-11.2) reported a lot of difficulty in any one domain and 0.7% (0.4-1.2) reported inability to do any one domains. In India,... 3.5% (2.3-5.1) a lot of difficulty in any one, and 0.9 (0.5-1.7)) inability to do any one."
+
+| Prevalence of DD in Cameroon and India|
+|---------------------------------------|
+|<img width="626" alt="Screenshot 2025-01-22 at 10 20 51 PM" src="https://github.com/user-attachments/assets/2eb53a90-d611-43ce-8228-e3af9abb4d92" />|
+
+- "Table 4 presents overall endorsement of basic and complex domains disaggregated by age. Children in the youngest group (2-4) were least to have any difficulties in any domains in both countries".
+
+- "In Cameroon, the most commonly reported limitations in basic domains at the some or greater difficulty level were learning and remembering (28.8% of children 5-17). Common difficulties in other basic functional domains were at least some difficulty hearing (7.6%) or seeing (5.8%)"
+
+| Table of disability prevalence by domains for Cameroon and India|
+|-----------------------------------------------------------------|
+| <img width="614" alt="Screenshot 2025-01-22 at 10 28 44 PM" src="https://github.com/user-attachments/assets/83c11fd0-a7cf-4910-b1f3-39344ba6edb3" /> |
+
+### Murphy et a., 2020
+
+- "Malawi is one of the poorest countries in the world, ranked 171 out of 189 countries on the Human Development Index (United Nations, 2018). The 2015/2016 Demographic and Health Survey Malway Housing and Population Census estimated disability prevalence among children aged 2-9 years to be 29%."
+
+- "The Washington Group/UNICEF Child Functioning Module (CFM) was used to measure functional difficulty in this study. The tool has been validated for the use with children in two age groups: children aged 2-4 years (16 questions) and children aged 5-17 years (24 questions). "
+
+- "Out of 935 children, 100 (10.7%) were classified as having **moderate disability** and 22 children (3.5%) were classified as having **severe disability**". Children in the sample were from ages 2-10 years with a median of 4.  
+
+|DD Prevalence by Age Group and Severity|
+|---------------------------------------|
+|<img width="443" alt="Screenshot 2025-01-23 at 5 00 08 PM" src="https://github.com/user-attachments/assets/0960fcc6-0d14-44b3-bd0c-97421489c5b1" />|
+
+| Difficulty in each functional domain|
+|--------------------------------------|
+|<img width="443" alt="Screenshot 2025-01-23 at 5 00 37 PM" src="https://github.com/user-attachments/assets/3ff46d47-9b33-4269-9905-ad4c38fb2b9a" /> |
+
+
 ## References
 
 Loeb, M. E., Eide, A. H., & Mont, D. (2008). Approaching the measurement of disability prevalence: the case of Zambia. Alter, 2(1), 32-43.
+
+Dunne, T. F., Chandna, J., Majo, F., Tavengwa, N., Mutasa, B., Chasekwa, B., ... & Gladstone, M. J. (2022). Performance of the UNICEF/UN Washington Group tool for identifying functional difficulty in rural Zimbabwean children. PloS one, 17(9), e0274664.
+
+Mactaggart, I., Cappa, C., Kuper, H., Loeb, M., & Polack, S. (2016). Field testing a draft version of the UNICEF/Washington Group Module on child functioning and disability. Background, methodology and preliminary findings from Cameroon and India. Alter, 10(4), 345-360.
+
+Murphy, R., Jolley, E., Lynch, P., Mankhwazi, M., Mbukwa, J., Bechange, S., ... & Schmidt, E. (2020). Estimated prevalence of disability and developmental delay among preschool children in rural Malawi: Findings from “Tikule Limodzi,” a cross‐sectional survey. Child: Care, Health and Development, 46(2), 187-194.
