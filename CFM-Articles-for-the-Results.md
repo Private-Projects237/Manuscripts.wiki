@@ -118,6 +118,53 @@ Key takeaways are how it is better to estimate disability from asking questions 
 |--------------------------------------|
 |<img width="443" alt="Screenshot 2025-01-23 at 5 00 37 PM" src="https://github.com/user-attachments/assets/3ff46d47-9b33-4269-9905-ad4c38fb2b9a" /> |
 
+### Sprunt et al., 2009
+
+- "Participants for the study were 5-15 year old students recruited from ten special schools and give inclusive education (mainstream) schools from the four administrative divisions in Fiji"
+- "This study used a draft of the CFM (5-17 year age group) current at February 2015, with permission from UNICEF and the Washington Group."
+
+- They mention CFM7 which is part of the screener while CFM-13 is the full screener. 
+
+- "The sample included 472 children... range: 5 to 15 years"
+
+| Prevalence of DD by different thresholds (notice these are mutually exclusive!)|
+|--------------------------------------------------------------------------------|
+|<img width="886" alt="Screenshot 2025-01-23 at 6 57 38 PM" src="https://github.com/user-attachments/assets/9884aa46-8712-4673-99e3-67e8cc367dc2" /> |
+
+| Domain difficulty|
+|------------------|
+|<img width="796" alt="Screenshot 2025-01-23 at 7 00 20 PM" src="https://github.com/user-attachments/assets/f0b6eb85-5586-479e-8d09-5a7023f96040" />|
+
+
+### Zia et al., 2020
+
+- "The UNICEF/Washington Group Child Functioning Module (CFM) assess child functioning among children between 5 and 17 years of age. This study adapted and validated the CFM at the Iganga-Mayuge Health and Demographic Surveillance Site (IM-HDSS) in Uganda"
+
+- "This study utilized a detailed CFM tool developed by the UNICEF/Washington Group on Disability Statistics. CFM was administered to caregivers of children previously identified to have disability using mWG-SS. 
+
+- "ICF-CY domains of:
+    - vision
+    - hearing
+    - hearing
+    - mobility 
+    - self-care (including feeding and dressing)
+    - communication
+    - learning
+    - remembering
+    - concentrating
+    - accepting change
+    - behavior
+    - making friends
+    - feeling anxious
+    - feeling depression
+
+"Comprises 24 questions over **13 domains** of function with responses on a 4-level Likert scale..."
+
+| Prevalence of DD in Uganda |
+|----------------------------|
+| <img width="869" alt="Screenshot 2025-01-23 at 7 13 03 PM" src="https://github.com/user-attachments/assets/56eee9c8-a8bc-486d-b9bd-d79887ada0c4" /> |
+
+
 
 ## References
 
@@ -128,3 +175,7 @@ Dunne, T. F., Chandna, J., Majo, F., Tavengwa, N., Mutasa, B., Chasekwa, B., ...
 Mactaggart, I., Cappa, C., Kuper, H., Loeb, M., & Polack, S. (2016). Field testing a draft version of the UNICEF/Washington Group Module on child functioning and disability. Background, methodology and preliminary findings from Cameroon and India. Alter, 10(4), 345-360.
 
 Murphy, R., Jolley, E., Lynch, P., Mankhwazi, M., Mbukwa, J., Bechange, S., ... & Schmidt, E. (2020). Estimated prevalence of disability and developmental delay among preschool children in rural Malawi: Findings from “Tikule Limodzi,” a cross‐sectional survey. Child: Care, Health and Development, 46(2), 187-194.
+
+Sprunt, B., McPake, B., & Marella, M. (2019). The UNICEF/Washington Group Child Functioning Module—Accuracy, Inter-Rater Reliability and Cut-Off Level for Disability Disaggregation of Fiji’s Education Management Information System. International journal of environmental research and public health, 16(5), 806.
+
+Zia, N., Loeb, M., Kajungu, D., Galiwango, E., Diener-West, M., Wegener, S., ... & Bachani, A. M. (2020). Adaptation and validation of UNICEF/Washington group child functioning module at the Iganga-Mayuge health and demographic surveillance site in Uganda. BMC Public Health, 20, 1-13.
