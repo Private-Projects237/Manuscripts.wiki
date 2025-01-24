@@ -166,6 +166,16 @@ Key takeaways are how it is better to estimate disability from asking questions 
 
 
 
+### Visser et al., 2016
+
+- "The aim of our study was to identify early childhood disabilities in children aged 24-48 months in a **rural** are of South Africa."
+
+- "This study was conducted in the Xhariep District of the Free State Province in central South Africa, with 50 carers whose children were registered on the South African Social Security Agency (SASSA) database..."
+
+- "The sample consisted of 50 primary carers... The small sample size (reflected by the wide CIs in Table 1) was a limitation of this study..."
+
+- "This pilot study is the first of its kind..."
+
 ## References
 
 Loeb, M. E., Eide, A. H., & Mont, D. (2008). Approaching the measurement of disability prevalence: the case of Zambia. Alter, 2(1), 32-43.
@@ -179,3 +189,5 @@ Murphy, R., Jolley, E., Lynch, P., Mankhwazi, M., Mbukwa, J., Bechange, S., ... 
 Sprunt, B., McPake, B., & Marella, M. (2019). The UNICEF/Washington Group Child Functioning Module—Accuracy, Inter-Rater Reliability and Cut-Off Level for Disability Disaggregation of Fiji’s Education Management Information System. International journal of environmental research and public health, 16(5), 806.
 
 Zia, N., Loeb, M., Kajungu, D., Galiwango, E., Diener-West, M., Wegener, S., ... & Bachani, A. M. (2020). Adaptation and validation of UNICEF/Washington group child functioning module at the Iganga-Mayuge health and demographic surveillance site in Uganda. BMC Public Health, 20, 1-13.
+
+Visser, M., Nel, M., Bronkhorst, C., Brown, L., Ezendam, Z., Mackenzie, K., ... & Venter, M. (2016). Childhood disability population-based surveillance: Assessment of the Ages and Stages Questionnaire Third Edition and Washington Group on Disability Statistics/UNICEF module on child functioning in a rural setting in South Africa. African Journal of Disability, 5(1).
