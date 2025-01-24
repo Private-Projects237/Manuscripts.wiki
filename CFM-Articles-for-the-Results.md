@@ -77,6 +77,11 @@ Key takeaways are how it is better to estimate disability from asking questions 
 |------------------------------------|
 |<img width="797" alt="Screenshot 2025-01-22 at 7 36 53 PM" src="https://github.com/user-attachments/assets/8b1ac8ca-41e1-46be-b8b4-5b90704281c7" />|
 
+- Looking at the supplementary table- it looks like **moderate** is equivalent to "a lot of difficulty" and **severe** is equivalent to "cannot at all". 
+
+| DD Supplementary Table|
+|-----------------------|
+|<img width="946" alt="Screenshot 2025-01-23 at 10 49 40 PM" src="https://github.com/user-attachments/assets/44e2dde2-23e7-4aed-a53b-69eb14019237" />|
 
 - "Following the excluded 'controlling behavior' domain, most functional difficulty was driven by 'playing' domain, followed by 'learning and cognition'."
 
