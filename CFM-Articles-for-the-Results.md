@@ -109,6 +109,13 @@ Key takeaways are how it is better to estimate disability from asking questions 
 
 ### Murphy et a., 2020
 
+- "Disability was classified using the recommended cut-off by the
+Washington Group of “a lot of difficulty” or “cannot do at all” in
+any one of the domains, “daily” for anxiety and depression, “more”
+or “a lot more” for controlling behaviour for children aged 2–4
+years, and “a lot more” for controlling behaviour for children aged
+5+ years."
+
 - "Malawi is one of the poorest countries in the world, ranked 171 out of 189 countries on the Human Development Index (United Nations, 2018). The 2015/2016 Demographic and Health Survey Malway Housing and Population Census estimated disability prevalence among children aged 2-9 years to be 29%."
 
 - "The Washington Group/UNICEF Child Functioning Module (CFM) was used to measure functional difficulty in this study. The tool has been validated for the use with children in two age groups: children aged 2-4 years (16 questions) and children aged 5-17 years (24 questions). "
