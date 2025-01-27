@@ -89,6 +89,8 @@ Key takeaways are how it is better to estimate disability from asking questions 
 
 - "Two population-based surveys of disability including people of all ages were conducted...in Cameroon (2013) and India (2014)".
 
+- "Each enumerated child aged 2–17 was assessed using a draft version of the UNICEF/Washington Group module on child functioning and disability."
+
 - "The sample-size was calculated using a conservative expected all-age prevalence of moderate/severe hearing, vision and physical impairment of 4%. A minimum all-age sample-size of 4056 per country was calculated, assuming 20% precision, 95% confidence, a design effect of 1.5 and 20% non-response".
 
 - "Two thirds of the sample in Cameroon reported at least some difficulty in at least one domains (63.9%, 95% CI 60.0-67.6), compared with one third in India (39.9%, 30.8-39.2)."
