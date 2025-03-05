@@ -27,6 +27,10 @@ We need to know this information because it will help us structure the main port
 
 - Contains information from how papers analyze rsEEG changes across time, so developmentally. Use this information to help you figure out how to approach the stats: [MegaGrant Master's rsEEG Changes Across Time Statistically](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-rsEEG-Changes-Across-Time-Statistically) 
 
+## Information about how rsEEG changes throughout development
+
+- This page contains info about how rsEEG changes through development, which is the basis for EEG biomarkers for maturation: [rsEEG Biomarkers for Brain Maturation](https://github.com/Private-Projects237/Manuscripts/wiki/rsEEG-Biomarkers-for-Brain-Maturation)
+
 ## Findings related to EEG differences between poor spellers and good spellers
 
 - Contains information from articles and sources they cited about rsEEG power differences between poor spellers and controls: [MegaGrant Master's rsEEG power differences between poor and good spellers](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-rsEEG-power-differences-between-poor-and-good-spellers)
