@@ -15,6 +15,12 @@ We need to know this information because it will help us structure the main port
 - Summaries of articles that fit these descriptions: [MegaGrant Master's Literature Review](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-Literature-Review)
 - **Update** due to how long and inefficient this process is, we will only do this for three papers. 
 
+
+## Absolute vs Relative Power
+
+- Everything we need to know about absolute and relative power: [Absolute vs Relative Power](https://github.com/Private-Projects237/Manuscripts/wiki/Absolute-vs-Relative-Power)
+
+
 ## General Knowledge and Outcomes of poor spelling children/adults
 
 - Contains information that will help formulate the first few paragraphs of the manuscript. Will describe information about maybe the prevalence of poor spelling, why it is important to know, what are the consequences of this, what research is known and set the stage for what is not know and needs further investigation: [MegaGrant Master's General Knowledge and Outcomes of Poor Spelling Children/Adults](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-General-Knowledge-and-Outcomes-of-Poor-Spelling-Children-Adults) 
