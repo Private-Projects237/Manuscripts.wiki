@@ -19,6 +19,8 @@ Several papers have been chosen based on their accessibility in Google Scholar a
 
 Below is a table created in excel that shows power differences in resting-state EEG conditions between an index group and controls. The control group is being used as a reference, therefore any effects below demonstrate differences in the index group compared to controls. The (+) indicates more power and the (-) represents less power than controls. (/) means there was no statistically significant differences and the blank space means it was not analyzed in the paper. Visually (if ignoring null results) it looks like the index group tends to have excess power for lower frequencies (delta and theta) and attenuated power for alpha. Beta seems to be more mixed. 
 
+
+
 ![Screenshot 2024-08-08 at 2 59 59 PM](https://github.com/user-attachments/assets/4549ae36-5484-4711-bd62-fed0881bc833)
 
 This table also gives information about relative vs absolute power being used analysis and whether eyes were opened or closed. Also while this sample of 11 papers is too small to make meaningful information from the subgroups of indexed children, it is interesting that the only papers with mostly null results are those of dyslexics!
