@@ -15,29 +15,19 @@ In our initial search 5 papers were found that had some relevant information to 
 Several papers have been chosen based on their accessibility in Google Scholar after choosing terms of best interest in answering the question from above. Information from these papers are available below. Additionally, these papers will also cite other papers that have done similar experiments. Those that seem helpful will be summarized and cited in a section below. 
 
 
-# Visual Overview of all Papers (Main effects)
+# Visual Overview of all Papers (Basically Group x FB Interactions)
 
-Below is a table created in excel that shows power differences in resting-state EEG conditions between an index group and controls. The control group is being used as a reference, therefore any effects below demonstrate differences in the index group compared to controls. The (+) indicates more power and the (-) represents less power than controls. (/) means there was no statistically significant differences and the blank space means it was not analyzed in the paper. Visually (if ignoring null results) it looks like the index group tends to have excess power for lower frequencies (delta and theta) and attenuated power for alpha. Beta seems to be more mixed. 
-
-
-
-![Screenshot 2024-08-08 at 2 59 59 PM](https://github.com/user-attachments/assets/4549ae36-5484-4711-bd62-fed0881bc833)
-
-This table also gives information about relative vs absolute power being used analysis and whether eyes were opened or closed. Also while this sample of 11 papers is too small to make meaningful information from the subgroups of indexed children, it is interesting that the only papers with mostly null results are those of dyslexics!
-
-**Need to come back and add sample size!**
-
-# Visual Overview of all Papers by Topography
-
-The image above informs us of whether one group had more or less power than another for the frequency bands delta, theta, alpha, and beta. However, it does not mention where these differences were occurring. For example, was there more power of theta in the index group in all channel regions or in one specific area? The table below took information from 10 papers and used it to construct areas where the index group had statistically more or less power than controls. Greater power was converted to a 1 and lesser power to -1. These values were summed to create the table below. If the number in 'Final.Direction' is positive then more papers reported an excess of power in index groups for that topographical location than less. For negative numbers less power was found in that region in index groups more often than higher. Locations around 0 meant few papers found differences there for either direction if any.
+The following table is available in the Master's directory. 
 
 
-<img width="618" alt="Screenshot 2024-08-08 at 2 39 22 PM" src="https://github.com/user-attachments/assets/d4bcf9e5-81f0-40e9-9de0-a126c049aeba">
+
+<img width="1430" alt="Screenshot 2025-03-13 at 1 06 24 PM" src="https://github.com/user-attachments/assets/f0555d29-02a3-4458-81a7-da239925b5d3" />
 
 
-**Disclaimer: ** This may not be the most accurate- will be going back to papers to confirm the numbers, or may introduce new papers into this sample, which would modify the table above. 
+<img width="1430" alt="Screenshot 2025-03-13 at 1 05 31 PM" src="https://github.com/user-attachments/assets/75c2fa1a-6a44-45de-80c5-ed158c1f2dfb" />
 
-Code for updating the numbers: [ONR Group Differences by Topography](https://github.com/Private-Projects237/Manuscripts/wiki/ONR-Group-Differences-by-Topography)
+<img width="1430" alt="Screenshot 2025-03-13 at 1 05 55 PM" src="https://github.com/user-attachments/assets/085720fe-bf16-40f8-b817-cd7e548cec5d" />
+
 
 # Information from the papers
 
