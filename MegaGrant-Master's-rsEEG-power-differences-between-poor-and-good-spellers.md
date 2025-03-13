@@ -17,8 +17,7 @@ Several papers have been chosen based on their accessibility in Google Scholar a
 
 # Visual Overview of all Papers (Basically Group x FB Interactions)
 
-The following table is available in the Master's directory. 
-
+The following table is available in the **Masters Project** directory. I highly recommend the this excel file is open and that columns are sorted alphabetically to make sense of subset patterns in the results across papers. 
 
 
 <img width="1430" alt="Screenshot 2025-03-13 at 1 06 24 PM" src="https://github.com/user-attachments/assets/f0555d29-02a3-4458-81a7-da239925b5d3" />
