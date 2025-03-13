@@ -146,65 +146,60 @@ Results:
 
 ## References
 
-Pinkerton, F., Watson, D. R., & McClelland, R. J. (1989). A neurophysiological study of children with reading, writing and spelling difficulties. Developmental Medicine & Child Neurology, 31(5), 569-581.
+Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
 
 Byring, R. F., Salmi, T. K., Sainio, K. O., & Örn, H. P. (1991). EEG in children with spelling disabilities. Electroencephalography and clinical Neurophysiology, 79(4), 247-255.
 
-Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
-
 Papagiannopoulou, E. A., & Lagopoulos, J. (2016). Resting state EEG hemispheric power asymmetry in children with dyslexia. Frontiers in pediatrics, 4, 11.
+
+Pinkerton, F., Watson, D. R., & McClelland, R. J. (1989). A neurophysiological study of children with reading, writing and spelling difficulties. Developmental Medicine & Child Neurology, 31(5), 569-581.
 
 Schiavone, G., Linkenkaer-Hansen, K., Maurits, N. M., Plakas, A., Maassen, B. A., Mansvelder, H. D., ... & van Zuijen, T. L. (2014). Preliteracy signatures of poor-reading abilities in resting-state EEG. Frontiers in human neuroscience, 8, 735.
 
 ## References from the papers
 
-Sklar, B., Hanley, J., & Simmons, W. W. (1972). An EEG experiment aimed toward identifying dyslexic children. Nature, 240(5381), 414-416.
-
-Maxwell, A. E., Fenwick, P. B. C., Fenton, G. W., & Dollimore, J. (1974). Reading ability and brain function: A simple statistical model. Psychological Medicine, 4(3), 274-280.
-
-Duffy, F. H., Denckla, M. B., Bartels, P. H., Sandini, G., & Kiessling, L. S. (1980). Dyslexia: Automated diagnosis by computerized classification of brain electrical activity. Annals of Neurology: Official Journal of the American Neurological Association and the Child Neurology Society, 7(5), 421-428.
-
-Grunau, R. V. E., Purves, S. J., McBurney, A. K., & Low, M. D. (1981). Identifying academic aptitude in adolescent children by psychological testing and EEG spectral analysis. Neuropsychologia, 19(1), 79-86.
-
-Callaway, E. (1975). AEP Asymmetry and other individual differences in cortical specialization. Brain electrical potentials and individual differences. New York, Grune and Stratton, 96-111. (Cant find it >:( )
-
-Satterfield, J. H., & Braley, B. W. (1977). Evoked potentials and brain maturation in hyperactive and normal children. Electroencephalography and Clinical Neurophysiology, 43(1), 43-51.
-
-Murdoch, B. D. (1974). Changes in the electro-encephalogram in minimal cerebral dysfunction. South African Medical Journal, 48(3).
-
-Rebert, C. S., Wexler, B. N., & Sproul, A. (1978). EEG asymmetry in educationally handicapped children. Electroencephalography and Clinical Neurophysiology, 45(4), 436-442.
-
 Ahn, H., Prichep, L., John, E. R., Baird, H., Trepetin, M., & Kaye, H. (1980). Developmental equations reflect brain dysfunctions. Science, 210(4475), 1259-1262.
+
+Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
 
 Byring, R., & Michelsson, K. (1984). School failure caused by dyslexia among adolescents visiting an adolescent unit. Acta Paedopsychiatrica: International Journal of Child & Adolescent Psychiatry.
 
-Hughes, J. R. (1978). Electroencephalographic and neurophysiological studies in dyslexia. Dyslexia: An appraisal of current knowledge, 205-239.
+Callaway, E. (1975). AEP Asymmetry and other individual differences in cortical specialization. Brain electrical potentials and individual differences. New York, Grune and Stratton, 96-111.
+
+Cavanagh, J. F., & Frank, M. J. (2014). Frontal theta as a mechanism for cognitive control. Trends in Cognitive Sciences, 18(8), 414-421.
+
+Clarke, A. R., Barry, R. J., McCarthy, R., & Selikowitz, M. (2002). EEG analysis of children with attention-deficit/hyperactivity disorder and comorbid reading disabilities. Journal of Learning Disabilities, 35(3), 276-285.
 
 Colon, E. J., Notermans, S. L. H., De Weerd, J. P. C., & Kap, J. (1979). The discriminating role of EEG power spectra in dyslexic children. Journal of Neurology, 221, 257-262.
+
+Duffy, F. H., Denckla, M. B., Bartels, P. H., Sandini, G., & Kiessling, L. S. (1980). Dyslexia: Automated diagnosis by computerized classification of brain electrical activity. Annals of Neurology: Official Journal of the American Neurological Association and the Child Neurology Society, 7(5), 421-428.
 
 Fein, G., Galin, D., Yingling, C. D., Johnstone, J., Davenport, L., & Herron, J. (1986). EEG spectra in dyslexic and control boys during resting conditions. Electroencephalography and Clinical Neurophysiology, 63(2), 87-97.
 
 García de León, M., Portellano, J. A., Cabanyes, J., & González, L. (1989). Brain mapping studies in dyslexia. Archivos de Neurobiologia, 52(5), 228-233.
 
-Gasser, T., Möcks, J., Lenard, H. G., Bächer, P., & Verleger, R. (1983). The EEG of mildly retarded children: developmental, classificatory, and topographic aspects. Electroencephalography and clinical Neurophysiology, 55(2), 131-144.
+Gasser, T., Möcks, J., Lenard, H. G., Bächer, P., & Verleger, R. (1983). The EEG of mildly retarded children: developmental, classificatory, and topographic aspects. Electroencephalography and Clinical Neurophysiology, 55(2), 131-144.
 
-Gasser, T., Verleger, R., Bächer, P., & Sroka, L. (1988). Development of the EEG of school-age children and adolescents. I. Analysis of band power. Electroencephalography and clinical neurophysiology, 69(2), 91-99.
+Gasser, T., Verleger, R., Bächer, P., & Sroka, L. (1988). Development of the EEG of school-age children and adolescents. I. Analysis of band power. Electroencephalography and Clinical Neurophysiology, 69(2), 91-99.
 
-Rumsey, J. M., Coppola, R., Denckla, M. B., Hamburger, S. D., & Kruesi, M. J. (1989). EEG spectra in severely dyslexic men: rest and word and design recognition. Electroencephalography and clinical neurophysiology, 73(1), 30-40.
+Grunau, R. V. E., Purves, S. J., McBurney, A. K., & Low, M. D. (1981). Identifying academic aptitude in adolescent children by psychological testing and EEG spectral analysis. Neuropsychologia, 19(1), 79-86.
 
-Klimesch, W. (1999). EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis. Brain research reviews, 29(2-3), 169-195.
+Harmony, T., Marosi, E., Becker, J., Rodríguez, M., Reyes, A., Fernández, T., ... & Bernal, J. (1995). Longitudinal quantitative EEG study of children with different performances on a reading-writing test. Electroencephalography and Clinical Neurophysiology, 95(6), 426-433.
 
-Pfurtscheller, G., & Da Silva, F. L. (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. Clinical neurophysiology, 110(11), 1842-1857.
+Hughes, J. R. (1978). Electroencephalographic and neurophysiological studies in dyslexia. Dyslexia: An Appraisal of Current Knowledge, 205-239.
 
-Cavanagh, J. F., & Frank, M. J. (2014). Frontal theta as a mechanism for cognitive control. Trends in cognitive sciences, 18(8), 414-421.
+Klimesch, W. (1999). EEG alpha and theta oscillations reflect cognitive and memory performance: a review and analysis. Brain Research Reviews, 29(2-3), 169-195.
 
-Harmony, T., Marosi, E., Becker, J., Rodríguez, M., Reyes, A., Fernández, T., ... & Bernal, J. (1995). Longitudinal quantitative EEG study of children with different performances on a reading-writing test. Electroencephalography and clinical neurophysiology, 95(6), 426-433.
+Maxwell, A. E., Fenwick, P. B. C., Fenton, G. W., & Dollimore, J. (1974). Reading ability and brain function: A simple statistical model. Psychological Medicine, 4(3), 274-280.
 
-Clarke, A. R., Barry, R. J., McCarthy, R., & Selikowitz, M. (2002). EEG analysis of children with attention-deficit/hyperactivity disorder and comorbid reading disabilities. Journal of learning disabilities, 35(3), 276-285.
+Murdoch, B. D. (1974). Changes in the electro-encephalogram in minimal cerebral dysfunction. South African Medical Journal, 48(3).
 
-Babiloni, C., Stella, G., Buffo, P., Vecchio, F., Onorati, P., Muratori, C., ... & Rossini, P. M. (2012). Cortical sources of resting state EEG rhythms are abnormal in dyslexic children. Clinical Neurophysiology, 123(12), 2384-2391.
+Pfurtscheller, G., & Da Silva, F. L. (1999). Event-related EEG/MEG synchronization and desynchronization: basic principles. Clinical Neurophysiology, 110(11), 1842-1857.
 
+Rebert, C. S., Wexler, B. N., & Sproul, A. (1978). EEG asymmetry in educationally handicapped children. Electroencephalography and Clinical Neurophysiology, 45(4), 436-442.
 
+Rumsey, J. M., Coppola, R., Denckla, M. B., Hamburger, S. D., & Kruesi, M. J. (1989). EEG spectra in severely dyslexic men: rest and word and design recognition. Electroencephalography and Clinical Neurophysiology, 73(1), 30-40.
 
+Satterfield, J. H., & Braley, B. W. (1977). Evoked potentials and brain maturation in hyperactive and normal children. Electroencephalography and Clinical Neurophysiology, 43(1), 43-51.
 
-
+Sklar, B., Hanley, J., & Simmons, W. W. (1972). An EEG experiment aimed toward identifying dyslexic children. Nature, 240(5381), 414-416.
