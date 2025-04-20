@@ -40,3 +40,4 @@ We need to know this information because it will help us structure the main port
 ## Findings related to EEG differences between poor spellers and good spellers
 
 - Contains information from articles and sources they cited about rsEEG power differences between poor spellers and controls: [MegaGrant Master's rsEEG power differences between poor and good spellers](https://github.com/Private-Projects237/Manuscripts/wiki/MegaGrant-Master's-rsEEG-power-differences-between-poor-and-good-spellers)
+- Contains the effect sizes (calculated) from poor vs good speller EEG differences: [Calculated Effect Sizes of EEG from Good vs Bad Spellers](https://github.com/Private-Projects237/Manuscripts/wiki/Calculated-Effect-Sizes-of-EEG-from-Good-vs-Bad-Spellers)
