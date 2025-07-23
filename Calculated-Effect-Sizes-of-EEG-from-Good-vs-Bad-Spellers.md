@@ -1,6 +1,11 @@
 # Overview
 Here we will cite the specific sentence that reports a significant difference, one that we reported in the paper and here we will keep track of effect sizes in case we need to reference it later.
 
+**The code to calculate these effect sizes is present in 'Intro Effect Sizes Calculation.Rmd', which is available in the MegaGrant Repository in Analyses.** (well most of it is- some if this was done prior to creating this script).
+
+For a quick reminder on how to calculate partial eta squared, the most common effect size to report for these types of studies, please visit: [Converting test statistics to partial eta squared from ANOVA](https://github.com/Private-Projects237/Statistics/wiki/Converting-test-statistics-to-partial-eta-square-from-ANOVA)
+
+
 ### Barriga-Paulino et al. (2011)
 - "Using SPSS 14.0, a mixed-model ANOVA was applied to
 the logarithm of the PSD of absolute and relative powers
@@ -73,67 +78,101 @@ This study produces an ANOVA table but does not show the statistics of the follo
 
 To save time write stuff out, I will just post snip shots of the code indicating partial eta-squared for each main effect/interaction:
 
+**While suspicious, according to Grok it is okay to have several lager partial eta squared values within the same model, I think this is in contrast to generalized eta squared**.
 | Absolute Power | Relative Power |
 |----------------|----------------|
-| ![Screenshot 2025-04-21 at 5 33 34 PM](https://github.com/user-attachments/assets/75351151-0bf1-42b6-bfc3-34e22d6b703c) | ![Screenshot 2025-04-21 at 5 33 52 PM](https://github.com/user-attachments/assets/2d5722a2-c896-40fb-bdda-c7f1e0ef56e7) |
+| ![Screenshot 2025-04-21 at 5 33 34 PM](https://github.com/user-attachments/assets/75351151-0bf1-42b6-bfc3-34e22d6b703c) | <img width="540" height="307" alt="Screenshot 2025-07-22 at 6 16 09 PM" src="https://github.com/user-attachments/assets/bb3b470e-3a40-49ca-96f1-c3a3fb21ec24" />|
 
-**Code to recreate the output**
-```
-anova_table_sep <- data.frame(
-  Effect = c("Age", "Channel", "Age * Channel", "Band", "Age * Band", "Channel * Band", "Age * Channel * Band"),
-  
-  # Absolute Power EO
-  Abs_EO_F = c(9.66, 314.77, 0, 2656.91, 4.28, 175.89, 2.19),
-  Abs_EO_df1 = c(7, 5, 35, 3, 19, 12, 84),
-  Abs_EO_df2 = c(131, 656, 656, 348, 348, 1575, 1575),
-  
-  # Absolute Power EC
-  Abs_EC_F = c(5.04, 555.54, 1.00, 2981.83, 8.33, 216.89, 2.50),
-  Abs_EC_df1 = c(7, 4, 26, 3, 19, 12, 85),
-  Abs_EC_df2 = c(134, 504, 504, 369, 369, 1630, 1630),
-  
-  # Relative Power EO
-  Rel_EO_F = c(9.93, 132.82, 2.79, 586.92, 3.83, 143.98, 2.04),
-  Rel_EO_df1 = c(7, 5, 37, 3, 18, 13, 89),
-  Rel_EO_df2 = c(131, 684, 684, 340, 340, 1657, 1657),
-  
-  # Relative Power EC
-  Rel_EC_F = c(10.35, 63.22, 4.01, 765.20, 8.23, 219.71, 2.84),
-  Rel_EC_df1 = c(7, 5, 34, 6, 18, 10, 73),
-  Rel_EC_df2 = c(134, 641, 641, 347, 347, 1401, 1401)
-)
 
-data_list <- list(Abs_EO = select(anova_table_sep, Effect, Abs_EO_F:Abs_EO_df2),
-                  Abs_EC = select(anova_table_sep, Effect, Abs_EC_F:Abs_EC_df2),
-                  Rel_EO = select(anova_table_sep, Effect, Rel_EO_F:Rel_EO_df2),
-                  Rel_EO = select(anova_table_sep, Effect, Rel_EC_F:Rel_EC_df2))
+### (Soroko et al., 2014)
 
-# Custom function
-Partial_eta_s_from_f_and_df <- function(f_stat, df_effect, df_error){
-  (f_stat * df_effect)/(f_stat * df_effect + df_error)
-}
+There are no effect sizes to report- the authors took 15 children and grouped them into four groups based on their EEG signature. They then ran regressions on their rsEEG activity across time (8 - 17 years of age), afterwards they reported which 1 Hz long frequency bands (like instead of averaging this info into alpha frequency band, they report on a small subsection of it) increased or decreased in what channels for each of the four groups. There are no means, no standard deviations, no beta regression coefficients, just information about whether a frequency band snippet significantly increased or decreased.  
 
-# Create a list to store new dataset
-data_list2 <- list()
+Only analyzed rsEEG as absolute power. 
 
-# run a for loop to produce the eta square for each row in each dataset
-for(ii in 1:length(data_list)) {
-  
-  # Extract current dataset
-  current_df <- data_list[[ii]]
-  
-  # Calculate partial eta squared
-  current_df$eta_squared <- mapply(Partial_eta_s_from_f_and_df, 
-                                   f_stat = current_df[,2], 
-                                   df_effect = current_df[,3], 
-                                   df_error = current_df[,4]) %>% round(3)
-  
-  # Save dataset
-  data_list2[[ii]] <- current_df
-}
-  
+| Table 2|
+|--------| 
+| <img width="860" height="608" alt="Screenshot 2025-07-22 at 7 06 56 PM" src="https://github.com/user-attachments/assets/aa223c6f-074d-49f6-ae81-09a7fca8706f" /> |
 
-# Print out the tables
-data_list2
-```
- 
+The arrows here indicate if power significantly increased or decreased as subjects got older. 
+
+| Figure 6|
+|---------|
+| <img width="851" height="558" alt="Screenshot 2025-07-22 at 7 07 44 PM" src="https://github.com/user-attachments/assets/a58f9cb0-7fc9-4ce7-b23f-a5e5fdce1539" /> |
+
+
+### (Harmony et al., 1990)
+
+No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom.
+
+| Example for Reporting Results (only p-values) |
+|-----------------------------------------------|
+| <img width="895" height="445" alt="Screenshot 2025-07-22 at 9 13 38 PM" src="https://github.com/user-attachments/assets/2a10fe1e-e1a1-460c-abc2-459c10bd9730" /> |
+
+### (Harmony et al., 1995)
+
+No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom. They mention in the papers that the means are present in graphs, which is true, but without knowing the standard deviations nothing can calculated.
+
+| Example of Reporting Results (only p-values) |
+|----------------------------------------------|
+| <img width="626" height="635" alt="Screenshot 2025-07-22 at 9 17 29 PM" src="https://github.com/user-attachments/assets/1e1aa618-ea2a-476a-af8b-aa7ca1402369" /> |
+
+### Pinkerton et al., 1989
+
+No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom. 
+
+| Example of Reporting Results (only p-values) |
+|----------------------------------------------|
+| <img width="769" height="621" alt="Screenshot 2025-07-22 at 9 21 46 PM" src="https://github.com/user-attachments/assets/e0095509-ca4f-44f6-83bd-ff1fb28d9c3d" /> |
+
+### (Colon et al., 1979)
+
+We technically could calculate effect sizes for this, Cohen's d, but it would be an abysmal amount of work- we would have to average across these variables, but first all of this information would need to be typed into R- maybe with AI we can knock this in a couple of hours but right now we will keep it in a purgatory state. 
+
+| Means and SD for Power for Three Ages |
+|---------------------------------------|
+| <img width="1210" height="543" alt="Screenshot 2025-07-22 at 9 31 35 PM" src="https://github.com/user-attachments/assets/39968ac1-52cc-4b5e-ab1f-dd3dc6b7955d" /> |
+
+
+### (Sklar et al., 1972)
+
+They do report F statistics with the degrees of freedom but it is very difficult to determine exactly what the frequency band is that is being measured- so it is not helpful. My findings from this paper are more related to the plot they showed plus what was verbally written in the manuscripts. P-values are not even presented at all in the manuscript!
+
+| rsEEG differences between dyslexic and ctrls | Confusing stats tables |
+|----------------------------------------------|------------------------|
+| <img width="478" height="574" alt="Screenshot 2025-07-22 at 9 43 41 PM" src="https://github.com/user-attachments/assets/f86e1501-d455-46ab-9c35-aef9ea8c1260" /> | <img width="597" height="518" alt="Screenshot 2025-07-22 at 9 44 34 PM" src="https://github.com/user-attachments/assets/d975126e-4824-48bc-83c9-bf0a1761b387" /> |
+
+### (Fein et al., 1986)
+
+They do report F statistics but not directly the effect and error degrees of freedom. However, with information on the analyses that were done, we can kinda figure this out. 
+
+These factors were used for each frequency band separately and it looks like all for Cz. These predictors were modeled by a repeated measures ANOVA. 
+
+There were essentially two cohorts- so these analyses were done essentially at two different time points with two different cohorts, both being made up of children with and without dyslexia:
+
+- **Cohort 1**: 32 controls; 29 dyslexics (total = 61)
+- **Cohort 2**: 20 controls; 21 dyslexics (total = 41)
+
+The Df below were calculated with the help from Grok. 
+
+| Factor | Levels | Cohort 1 Df Effect | Cohort 1 Df Error | Cohort 2 Df Effect | Cohort 2 Df Error |
+|--------|--------|--------------------|-------------------|--------------------|-------------------|
+| Group | Ctrs vs Dyslexics   |   1  |   59 |  1 |  39  |
+| Condition | EO vs EC |  1 |  59  |  1 |  39  | 
+| Topo1 | temp vs cen vs parie |  2   | 118   |  2  |  78  |
+| Top2 | left vs right |  1   |  59  |  1 |  39  |
+
+^ Again, there is no main effect of frequency band because they ran this model on each frequency band as an outcome. 
+
+Main effects reported + calculated partial eta squared
+- **alpha**: lower in dyslexics than controls (cohort 1); F = 6.30, df_effect = 1, df_error = 59; eta_s = 0.10
+- **alpha**: similar between groups (cohort2); F = 0.21, df_effect = 1, df_error = 39; eta_s = 0.01
+
+
+
+
+
+
+
+
+
