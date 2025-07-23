@@ -168,10 +168,22 @@ Main effects reported + calculated partial eta squared
 - **alpha**: lower in dyslexics than controls (cohort 1); F = 6.30, df_effect = 1, df_error = 59; eta_s = 0.10
 - **alpha**: similar between groups (cohort2); F = 0.21, df_effect = 1, df_error = 39; eta_s = 0.01
 
+### (Arns et al., 2007)
 
+The following differences between the two groups were found: 
+- Delta: increased Delta power for the dyslexia group at Fp1 (F = 6.315, df = 1, 33, p = 0.017), 
+    - Fp2 (F = 4.861, df = 1, 34, p = 0.034), 
+    - F7 (F = 4.806, df = 1, 34, p = 0.035) and 
+    - T6 (F = 6.193, df = 1, 35, p = 0.018)."
+- "Theta: increased Theta at Fp1 (F = 11.072, df = 1, 33, p = 0.002), 
+    - Fp2 (F = 5.074, df = 1, 34, p = 0.031) and 
+    - F7 (F = 8.267, df = 1, 34, p = 0.007). 
+- Beta 1: increased beta-1 at F7 (F = 4.450, df = 1, 34, p = 0.042)."
 
-
-
+With this information, we were able to calculate partial eta squared for the following:
+- delta eta_s: 0.13, 0.12, 0.15;
+- theta eta_s: 0.13, 0.20
+- beta eta_s: 0.12  
 
 
 
