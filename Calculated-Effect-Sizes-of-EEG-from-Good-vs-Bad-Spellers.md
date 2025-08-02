@@ -185,6 +185,23 @@ With this information, we were able to calculate partial eta squared for the fol
 - theta eta_s: 0.13, 0.20
 - beta eta_s: 0.12  
 
+### (Maxwell et al., 1974)
+
+They used **Fisher's sign test** to control for the repeated nature of the data. The issue is that this provides p-values, but no other statistics that can be used to calculate an effect size. 
+
+| Results displayed as a Plot | Analysis Used |
+|-----------------------------|---------------|
+|<img width="681" height="606" alt="Screenshot 2025-08-02 at 5 47 10 PM" src="https://github.com/user-attachments/assets/d1ab7cf7-230b-4857-86f5-f644b59e4f75" /> | <img width="461" height="427" alt="Screenshot 2025-08-02 at 5 47 50 PM" src="https://github.com/user-attachments/assets/51a9cfb5-2b9d-4d3f-abab-6e3de284ae14" /> |
 
 
+### (Rumsey et al., 1989)
+
+Group differences (dyslexic vs matched control men) was analyzed by using MANOVA. Groups was the between-subject factor while state (rest vs. task) and side were within-subject factors. Basically, mean power for the different frequency bands was the outcome, that's why MANOVA was used since the model considers power as multiple outcomes- therefore there is no factor of frequency band introduced into the model and power differences across frequency band cannot be reliably tested!
+
+
+We technically can calculate effect sizes but it would only be for alpha at three different regions. Idk if it's worth the hassel, especially since there were null results for all the frequency bands. All other reported results are just p-values. 
+
+| EEG Results as P values | Alpha Mean and SD Between Groups |
+|-------------------------|----------------------------------|
+| <img width="771" height="390" alt="Screenshot 2025-08-02 at 6 23 00 PM" src="https://github.com/user-attachments/assets/f7f46c2c-7254-4854-a086-12af7f0ef940" /> | <img width="523" height="585" alt="Screenshot 2025-08-02 at 6 23 25 PM" src="https://github.com/user-attachments/assets/4acf9883-5a0c-4f0b-82ea-6b04654e28b5" /> |
 
