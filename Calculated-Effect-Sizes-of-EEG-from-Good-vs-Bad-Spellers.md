@@ -103,13 +103,25 @@ The arrows here indicate if power significantly increased or decreased as subjec
 
 ### (Harmony et al., 1990)
 
-No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom.
+- A total of 81 subjects 6-12 years (41 boys and 40 girls) were categorized into four groups:
+- Good performers = 33
+- Regular Performers = 23
+- Poor performers = 17
+- Very poor performers = 8
+
+
+No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom. Analysis was done using **MANOVA**. 
 
 | Example for Reporting Results (only p-values) |
 |-----------------------------------------------|
 | <img width="895" height="445" alt="Screenshot 2025-07-22 at 9 13 38 PM" src="https://github.com/user-attachments/assets/2a10fe1e-e1a1-460c-abc2-459c10bd9730" /> |
 
 ### (Harmony et al., 1995)
+
+- 49 children were classified into three groups based on their reading and writing performance.
+- Group 1: adequate performance for age (control; n = 18, T1 mean age = 9.57, T2 mean age = 12.15)
+- Group 2: below level performance with minor difficulties (n = 16, T1 mean age = 8.99, T2 mean age = 11.95)
+- group 3: Below level performance with severe difficulties (n = 15, T1 mean age = 9.22, T2 mean age = 12.38)
 
 No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom. They mention in the papers that the means are present in graphs, which is true, but without knowing the standard deviations nothing can calculated.
 
@@ -119,6 +131,10 @@ No effect sizes where able to be calculated because no means, standard deviation
 
 ### Pinkerton et al., 1989
 
+- Total of 32 male children 8-9 years old
+- 14 were 'poor readers' (index group)
+- 18 were 'good readers' (control group)
+
 No effect sizes where able to be calculated because no means, standard deviations were presented nor test statistics with the effect/error degrees of freedom. 
 
 | Example of Reporting Results (only p-values) |
@@ -126,6 +142,14 @@ No effect sizes where able to be calculated because no means, standard deviation
 | <img width="769" height="621" alt="Screenshot 2025-07-22 at 9 21 46 PM" src="https://github.com/user-attachments/assets/e0095509-ca4f-44f6-83bd-ff1fb28d9c3d" /> |
 
 ### (Colon et al., 1979)
+
+- Total of 93 children ages between the ages of 7 and 11 years old
+- normal group (n = 49)
+- dyslexic group (n = 44)
+
+However they analyzed the data for subjects of the same age
+- Dyslexics: 8 year olds (n=21); 9 year olds (n=11); 10 year olds (n=9)
+ 
 
 We technically could calculate effect sizes for this, Cohen's d, but it would be an abysmal amount of work- we would have to average across these variables, but first all of this information would need to be typed into R- maybe with AI we can knock this in a couple of hours but right now we will keep it in a purgatory state. 
 
@@ -135,6 +159,9 @@ We technically could calculate effect sizes for this, Cohen's d, but it would be
 
 
 ### (Sklar et al., 1972)
+
+- 12 dyslexic children (mean age = 11.5 years old, 9-18 years old)
+- 13 controls (mean age = 11.6 years, 7-16 years)
 
 They do report F statistics with the degrees of freedom but it is very difficult to determine exactly what the frequency band is that is being measured- so it is not helpful. My findings from this paper are more related to the plot they showed plus what was verbally written in the manuscripts. P-values are not even presented at all in the manuscript!
 
@@ -150,8 +177,8 @@ These factors were used for each frequency band separately and it looks like all
 
 There were essentially two cohorts- so these analyses were done essentially at two different time points with two different cohorts, both being made up of children with and without dyslexia:
 
-- **Cohort 1**: 32 controls; 29 dyslexics (total = 61)
-- **Cohort 2**: 20 controls; 21 dyslexics (total = 41)
+- **Cohort 1**: 32 controls; 29 dyslexics (total = 61; 10-12 years)
+- **Cohort 2**: 20 controls; 21 dyslexics (total = 41; 9-13 years)
 
 The Df below were calculated with the help from Grok. 
 
@@ -170,6 +197,10 @@ Main effects reported + calculated partial eta squared
 
 ### (Arns et al., 2007)
 
+- 19 children with dyslexia (mean age = 10.33, age range = 8-16)
+- 19 controls (mean age = 10.34, age range = 8-16)
+ 
+
 The following differences between the two groups were found: 
 - Delta: increased Delta power for the dyslexia group at Fp1 (F = 6.315, df = 1, 33, p = 0.017), 
     - Fp2 (F = 4.861, df = 1, 34, p = 0.034), 
@@ -187,6 +218,10 @@ With this information, we were able to calculate partial eta squared for the fol
 
 ### (Maxwell et al., 1974)
 
+- 150 children
+- Grouped as below and above average on reading... (average age 7)
+- I think they split it 50/50 
+
 They used **Fisher's sign test** to control for the repeated nature of the data. The issue is that this provides p-values, but no other statistics that can be used to calculate an effect size. 
 
 | Results displayed as a Plot | Analysis Used |
@@ -196,6 +231,9 @@ They used **Fisher's sign test** to control for the repeated nature of the data.
 
 ### (Rumsey et al., 1989)
 
+- 14 severely dyslexic men (mean age = 22)
+- 15 matched controls. 
+
 Group differences (dyslexic vs matched control men) was analyzed by using MANOVA. Groups was the between-subject factor while state (rest vs. task) and side were within-subject factors. Basically, mean power for the different frequency bands was the outcome, that's why MANOVA was used since the model considers power as multiple outcomes- therefore there is no factor of frequency band introduced into the model and power differences across frequency band cannot be reliably tested!
 
 
@@ -204,4 +242,40 @@ We technically can calculate effect sizes but it would only be for alpha at thre
 | EEG Results as P values | Alpha Mean and SD Between Groups |
 |-------------------------|----------------------------------|
 | <img width="771" height="390" alt="Screenshot 2025-08-02 at 6 23 00 PM" src="https://github.com/user-attachments/assets/f7f46c2c-7254-4854-a086-12af7f0ef940" /> | <img width="523" height="585" alt="Screenshot 2025-08-02 at 6 23 25 PM" src="https://github.com/user-attachments/assets/4acf9883-5a0c-4f0b-82ea-6b04654e28b5" /> |
+
+### (Babiloni et al., 2012)
+
+This paper looked at mean relative power difference between dyslexics and controls. They basically produced 96 means (2 groups x 8 frequency bands x 6 topographies). I am confused because they said they used ANOVA to analyze the data but do not mention it is a repeated measures ANOVA nor what variables were between vs within... 
+
+For our purposes, we care more about the two-way interaction between group and frequency band (F(7,245) = 2.54; p < 0.0154)), but they also did report a three-way interaction between group, frequency band, and topography (F(35,1225) = 2.19; p < 0.0001)). 
+
+- Partial Eta Square for two-way interaction: 0.07
+- Partial Eta Square for three-way interaction: 0.06
+
+| Effect of of Group on Relative Power Across Frequency Bands Ignoring Topography |
+|---------------------------------------------------------------------------------|
+| <img width="725" height="436" alt="Screenshot 2025-08-02 at 7 00 46 PM" src="https://github.com/user-attachments/assets/7f079f1f-a816-43da-bc2c-a5d72f0ec927" /> |
+
+### (Papagiannopoulou & Lagopoulos, 2016)
+- 21 dyslexia (mean age = 8 years)
+- 19 normal readers (mean age = 8)
+- "Each frequency band analysis was submitted separately to a **repeated-measures' two-way ANOVA** in which group (Dyslexia vs. Controls) was between-subject factor and site (region) was a repeated within-subject factor".
+
+- "Children with dyslexia had significantly greater Theta power in the frontal region [F(5.25); df(1,38); p = 0.028] (mean = 1.79; SD = 2.0; range = 7.7), also significantly greater Theta power in Broca’s Area [F(6.34); df(1,38); p = 0.016] (mean = 4.38; SD = 2.3; range = 9.6) and greater Theta power in the left hemisphere [F(4.74); df(1,38); p = 0.36] (mean = 1.9; SD = 3.4; range = 8.3), when compared to controls"
+
+- Partial Eta Square for Frontal & Theta Power in Dyslexic Children: 0.12
+- Partial Eta Square for Brocha & Theta Power in Dyslexic Children: 0.14
+- Partial Eta Square for Left Hemipshere & Theta Power in Dyslexic Children: 0.11
+
+
+### (Ahn et al., 1980)
+- Group 1: 306 children, 6 to 16 years old normal intelligence and school achievement (controls)
+- Group 4: 143 children, 6 to 16 years (generalized learning disability)
+- Group 5: 163 children, 6 to 16 years old (specific learning difficulties)
+
+I genuinely do not understand exactly what they did, but it is **not possible to obtain effect sizes** because they basically within groups (like within Group1, Group2, Group3), two proportions are calculated, one that represents the proportion of normal recordings vs one that represents the proportion of non normal recordings (They are too high or too low, outside the 95% CI of z-scores). They used Group 1 to decide the relative power thresholds that are considered high or low and then used those thresholds for the other groups, thus obtaining these proportions across the three groups and comparing them. No test statistics were reported.
+
+| Comparing Table Between Groups | Only reporting p-values |
+|--------------------------------|-------------------------|
+| <img width="887" height="456" alt="Screenshot 2025-08-02 at 8 12 35 PM" src="https://github.com/user-attachments/assets/7a5722f4-dfb4-486c-a0db-54dd950d6852" /> | <img width="308" height="310" alt="Screenshot 2025-08-02 at 8 13 04 PM" src="https://github.com/user-attachments/assets/06ddadc9-d70f-49e6-a111-17df48383b7a" /> |
 
